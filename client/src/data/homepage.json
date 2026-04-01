@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "eyebrow": "347 models live · Updated daily",
+    "title": "Find your perfect AI model with guided discovery",
+    "subtitle": "A dashboard-style home for exploring models, comparing labs, and jumping into the right workflow without having to know the jargon first.",
+    "searchPlaceholder": "Search models, labs, or use cases..."
+  },
+  "stats": [
+    {
+      "label": "AI Models",
+      "value": "525+",
+      "sublabel": "ready to explore",
+      "color": "accent"
+    },
+    {
+      "label": "Builders",
+      "value": "82K",
+      "sublabel": "using the hub",
+      "color": "blue"
+    },
+    {
+      "label": "Labs",
+      "value": "28",
+      "sublabel": "major providers",
+      "color": "teal"
+    },
+    {
+      "label": "Avg Rating",
+      "value": "4.8",
+      "sublabel": "community score",
+      "color": "amber"
+    }
+  ],
+  "quickActions": [
+    {
+      "id": "image",
+      "icon": "🎨",
+      "title": "Create images",
+      "description": "Generate visuals, mockups, and artwork."
+    },
+    {
+      "id": "audio",
+      "icon": "🎵",
+      "title": "Generate audio",
+      "description": "Voice, speech, and sound workflows."
+    },
+    {
+      "id": "video",
+      "icon": "🎬",
+      "title": "Create video",
+      "description": "Storyboard, script, and produce clips."
+    },
+    {
+      "id": "data",
+      "icon": "📊",
+      "title": "Analyse data",
+      "description": "Summaries, insights, and document analysis."
+    },
+    {
+      "id": "agents",
+      "icon": "🤖",
+      "title": "Build agents",
+      "description": "Tool use, workflows, and automations."
+    },
+    {
+      "id": "explore",
+      "icon": "🔭",
+      "title": "Just exploring",
+      "description": "See what AI can do for you."
+    }
+  ],
+  "footer": {
+    "brand": "NexusAI Model Marketplace",
+    "note": "All model data is sourced from local JSON and refreshed in the app."
+  }
+}

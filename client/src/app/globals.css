@@ -1,0 +1,375 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #C8622E;
+  --bg: #F4F2EE;
+  --text: #1C1A16;
+  --blue: #1E4DA8;
+  --teal: #0A5E49;
+  --amber: #8A5A00;
+  --rose: #9B2042;
+  --green: #2E9E5B;
+  --bg2: #ECEAE4;
+  --text2: #5A5750;
+  --text3: #9E9B93;
+}
+
+/* Base styles */
+body {
+  @apply bg-[#F4F2EE] text-[#1C1A16];
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-width: 375px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text2);
+}
+
+/* Keyframe animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes orbDrift1 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(20px, -10px) rotate(120deg);
+  }
+  66% {
+    transform: translate(-10px, 15px) rotate(240deg);
+  }
+}
+
+@keyframes orbDrift2 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(-15px, 10px) rotate(-120deg);
+  }
+  66% {
+    transform: translate(10px, -15px) rotate(-240deg);
+  }
+}
+
+@keyframes orbDrift3 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(10px, 15px) rotate(180deg);
+  }
+  66% {
+    transform: translate(-20px, -5px) rotate(360deg);
+  }
+}
+
+@keyframes dotBlink {
+  0%, 100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes micPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(200, 98, 46, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(200, 98, 46, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(200, 98, 46, 0);
+  }
+}
+
+@keyframes optIn {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes hsSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes obFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes obSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Animation utility classes */
+.animate-fadeUp {
+  animation: fadeUp 0.6s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.8s ease-out;
+}
+
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-orb-drift-1 {
+  animation: orbDrift1 20s ease-in-out infinite;
+}
+
+.animate-orb-drift-2 {
+  animation: orbDrift2 25s ease-in-out infinite;
+}
+
+.animate-orb-drift-3 {
+  animation: orbDrift3 30s ease-in-out infinite;
+}
+
+.animate-dot-blink {
+  animation: dotBlink 1.5s infinite;
+}
+
+.animate-mic-pulse {
+  animation: micPulse 2s infinite;
+}
+
+.animate-opt-in {
+  animation: optIn 0.5s ease-out;
+}
+
+.animate-hs-slide-up {
+  animation: hsSlideUp 0.8s ease-out;
+}
+
+.animate-ob-fade-up {
+  animation: obFadeUp 0.6s ease-out;
+}
+
+.animate-ob-slide-in {
+  animation: obSlideIn 0.6s ease-out;
+}
+
+/* Badge classes */
+.badge-new {
+  @apply px-2 py-1 text-xs font-medium rounded-full;
+  background-color: rgba(30, 77, 168, 0.1);
+  color: var(--blue);
+  border: 1px solid rgba(30, 77, 168, 0.2);
+}
+
+.badge-hot {
+  @apply px-2 py-1 text-xs font-medium rounded-full;
+  background-color: rgba(200, 98, 46, 0.1);
+  color: var(--accent);
+  border: 1px solid rgba(200, 98, 46, 0.2);
+}
+
+.badge-open {
+  @apply px-2 py-1 text-xs font-medium rounded-full;
+  background-color: rgba(10, 94, 73, 0.1);
+  color: var(--teal);
+  border: 1px solid rgba(10, 94, 73, 0.2);
+}
+
+.badge-beta {
+  @apply px-2 py-1 text-xs font-medium rounded-full;
+  background-color: rgba(138, 90, 0, 0.1);
+  color: var(--amber);
+  border: 1px solid rgba(138, 90, 0, 0.2);
+}
+
+/* Tag color classes */
+.t-blue {
+  @apply px-3 py-1 text-sm font-medium rounded-full;
+  background-color: rgba(30, 77, 168, 0.1);
+  color: var(--blue);
+  border: 1px solid rgba(30, 77, 168, 0.2);
+}
+
+.t-teal {
+  @apply px-3 py-1 text-sm font-medium rounded-full;
+  background-color: rgba(10, 94, 73, 0.1);
+  color: var(--teal);
+  border: 1px solid rgba(10, 94, 73, 0.2);
+}
+
+.t-amber {
+  @apply px-3 py-1 text-sm font-medium rounded-full;
+  background-color: rgba(138, 90, 0, 0.1);
+  color: var(--amber);
+  border: 1px solid rgba(138, 90, 0, 0.2);
+}
+
+.t-rose {
+  @apply px-3 py-1 text-sm font-medium rounded-full;
+  background-color: rgba(155, 32, 66, 0.1);
+  color: var(--rose);
+  border: 1px solid rgba(155, 32, 66, 0.2);
+}
+
+.t-accent {
+  @apply px-3 py-1 text-sm font-medium rounded-full;
+  background-color: rgba(200, 98, 46, 0.1);
+  color: var(--accent);
+  border: 1px solid rgba(200, 98, 46, 0.2);
+}
+
+/* Hover states */
+.interactive {
+  @apply transition-all duration-200;
+}
+
+.interactive:hover {
+  @apply transform -translate-y-0.5;
+}
+
+/* Gradient backgrounds */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--accent) 0%, #E07C3C 100%);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, var(--blue) 0%, #2A5FC9 100%);
+}
+
+.gradient-teal {
+  background: linear-gradient(135deg, var(--teal) 0%, #0D7A5E 100%);
+}
+
+/* Custom utilities */
+.backdrop-blur-14px {
+  backdrop-filter: blur(14px);
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(200, 98, 46, 0.2);
+  color: var(--text);
+}
+
+/* Focus styles */
+:focus-visible {
+  @apply outline-none ring-2 ring-[#C8622E] ring-offset-2 ring-offset-[#F4F2EE];
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}

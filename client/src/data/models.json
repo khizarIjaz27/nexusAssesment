@@ -1,0 +1,5902 @@
+[
+  {
+    "id": "gpt-5",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 5,
+    "reviews": 3557,
+    "price": "$9.02/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 9.02,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 1,
+    "variations": [
+      {
+        "id": "gpt-5-full",
+        "icon": "🧠",
+        "name": "GPT-5 Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-turbo",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Turbo",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Turbo. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.7,
+    "reviews": 4630,
+    "price": "$4.06/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 4.06,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 2,
+    "variations": [
+      {
+        "id": "gpt-5-turbo-full",
+        "icon": "🧠",
+        "name": "GPT-5 Turbo Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-image",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Image",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Image. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.5,
+    "reviews": 1843,
+    "price": "$8.90/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 8.9,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 3,
+    "variations": [
+      {
+        "id": "gpt-5-image-full",
+        "icon": "🧠",
+        "name": "GPT-5 Image Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-code",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Code",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Code. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.3,
+    "reviews": 1235,
+    "price": "$8.00/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 8,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 4,
+    "variations": [
+      {
+        "id": "gpt-5-code-full",
+        "icon": "🧠",
+        "name": "GPT-5 Code Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-voice",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Voice",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Voice. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.2,
+    "reviews": 940,
+    "price": "$2.06/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 2.06,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 5,
+    "variations": [
+      {
+        "id": "gpt-5-voice-full",
+        "icon": "🧠",
+        "name": "GPT-5 Voice Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-video",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Video",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Video. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 2977,
+    "price": "$3.14/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 3.14,
+    "isFeatured": true,
+    "isTrending": true,
+    "trendingOrder": 6,
+    "variations": [
+      {
+        "id": "gpt-5-video-full",
+        "icon": "🧠",
+        "name": "GPT-5 Video Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-multimodal",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Multimodal",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Multimodal. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.9,
+    "reviews": 1431,
+    "price": "$7.66/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 7.66,
+    "isFeatured": true,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gpt-5-multimodal-full",
+        "icon": "🧠",
+        "name": "GPT-5 Multimodal Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-reasoning",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Reasoning",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Reasoning. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 5,
+    "reviews": 578,
+    "price": "$9.92/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.92,
+    "isFeatured": true,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gpt-5-reasoning-full",
+        "icon": "🧠",
+        "name": "GPT-5 Reasoning Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-agent",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Agent",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Agent. Advanced AI model for various tasks.",
+    "tags": [
+      "Math",
+      "Research",
+      "Enterprise"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.4,
+    "reviews": 3325,
+    "price": "$1.93/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 1.93,
+    "isFeatured": true,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gpt-5-agent-full",
+        "icon": "🧠",
+        "name": "GPT-5 Agent Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-enterprise",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Enterprise",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Enterprise. Advanced AI model for various tasks.",
+    "tags": [
+      "Research",
+      "Enterprise",
+      "Open Source"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.2,
+    "reviews": 3463,
+    "price": "$8.25/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 8.25,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gpt-5-enterprise-full",
+        "icon": "🧠",
+        "name": "GPT-5 Enterprise Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-5-mobile",
+    "icon": "🧠",
+    "bg": "#EEF2FD",
+    "name": "GPT-5 Mobile",
+    "lab": "OpenAI",
+    "org": "OpenAI",
+    "desc": "OpenAI's GPT-5 Mobile. Advanced AI model for various tasks.",
+    "tags": [
+      "Enterprise",
+      "Open Source",
+      "Free"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.8,
+    "reviews": 297,
+    "price": "$5.23/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 5.23,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gpt-5-mobile-full",
+        "icon": "🧠",
+        "name": "GPT-5 Mobile Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-opus-46",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude Opus 4.6",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude Opus 4.6. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.5,
+    "reviews": 4573,
+    "price": "$4.61/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 4.61,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-opus-46-full",
+        "icon": "👑",
+        "name": "Claude Opus 4.6 Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-sonnet-46",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude Sonnet 4.6",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude Sonnet 4.6. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.8,
+    "reviews": 4963,
+    "price": "$8.17/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 8.17,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-sonnet-46-full",
+        "icon": "👑",
+        "name": "Claude Sonnet 4.6 Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-haiku-45",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude Haiku 4.5",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude Haiku 4.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.3,
+    "reviews": 2934,
+    "price": "$4.97/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 4.97,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-haiku-45-full",
+        "icon": "👑",
+        "name": "Claude Haiku 4.5 Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": {
+      "context": "1.05M",
+      "input": "$2.50",
+      "output": "$15",
+      "multimodal": true,
+      "speed": "🟢 Fast",
+      "bestFor": "High-precision professional tasks"
+    },
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-35-sonnet",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude 3.5 Sonnet",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude 3.5 Sonnet. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.9,
+    "reviews": 499,
+    "price": "$8.07/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 8.07,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-35-sonnet-full",
+        "icon": "👑",
+        "name": "Claude 3.5 Sonnet Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-35-haiku",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude 3.5 Haiku",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude 3.5 Haiku. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 5,
+    "reviews": 2750,
+    "price": "$3.93/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 3.93,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-35-haiku-full",
+        "icon": "👑",
+        "name": "Claude 3.5 Haiku Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-3-opus",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude 3 Opus",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude 3 Opus. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.8,
+    "reviews": 5089,
+    "price": "$8.69/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 8.69,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-3-opus-full",
+        "icon": "👑",
+        "name": "Claude 3 Opus Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-3-sonnet",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude 3 Sonnet",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude 3 Sonnet. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.4,
+    "reviews": 1633,
+    "price": "$4.31/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 4.31,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-3-sonnet-full",
+        "icon": "👑",
+        "name": "Claude 3 Sonnet Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "claude-3-haiku",
+    "icon": "👑",
+    "bg": "#FDF1EB",
+    "name": "Claude 3 Haiku",
+    "lab": "Anthropic",
+    "org": "Anthropic",
+    "desc": "Anthropic's Claude 3 Haiku. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.7,
+    "reviews": 441,
+    "price": "$7.54/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.54,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "claude-3-haiku-full",
+        "icon": "👑",
+        "name": "Claude 3 Haiku Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-31-pro",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 3.1 Pro",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 3.1 Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 4333,
+    "price": "$1.49/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 1.49,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [
+      {
+        "id": "gemini-31-pro-full",
+        "icon": "🔬",
+        "name": "Gemini 3.1 Pro Full",
+        "tag": "Flagship · computer use agents",
+        "desc": "Native computer-use agents, improved reasoning efficiency, 1M+ context.",
+        "ctx": "1.05M",
+        "speed": "~1.2s",
+        "price": "$2.50/$15/1M",
+        "updated": "Mar 2026",
+        "badge": "🔥 Most Popular",
+        "benefits": [
+          "Native computer-use agents",
+          "1M+ context window",
+          "Improved reasoning efficiency",
+          "High-precision professional tasks"
+        ]
+      }
+    ],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-31-flash",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 3.1 Flash",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 3.1 Flash. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 5,
+    "reviews": 1448,
+    "price": "$3.02/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 3.02,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-31-flash-lite",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 3.1 Flash-Lite",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 3.1 Flash-Lite. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.8,
+    "reviews": 3469,
+    "price": "$2.28/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.28,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-3-pro",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 3 Pro",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 3 Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.6,
+    "reviews": 606,
+    "price": "$1.09/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 1.09,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-3-flash",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 3 Flash",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 3 Flash. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.3,
+    "reviews": 2215,
+    "price": "$5.28/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 5.28,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-25-pro",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 2.5 Pro",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 2.5 Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.6,
+    "reviews": 700,
+    "price": "$9.71/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 9.71,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-20-ultra",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 2.0 Ultra",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 2.0 Ultra. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.3,
+    "reviews": 2065,
+    "price": "$8.38/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 8.38,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemini-15-pro",
+    "icon": "🔬",
+    "bg": "#E8F0FE",
+    "name": "Gemini 1.5 Pro",
+    "lab": "Google",
+    "org": "Google",
+    "desc": "Google's Gemini 1.5 Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.9,
+    "reviews": 468,
+    "price": "$7.00/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-4-maverick",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 4 Maverick",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 4 Maverick. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.2,
+    "reviews": 941,
+    "price": "$8.86/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 8.86,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-4-scout",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 4 Scout",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 4 Scout. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.8,
+    "reviews": 409,
+    "price": "$7.01/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.01,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-31-405b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 3.1 405B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 3.1 405B. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.7,
+    "reviews": 1027,
+    "price": "$1.98/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 1.98,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-31-70b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 3.1 70B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 3.1 70B. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.6,
+    "reviews": 1488,
+    "price": "$2.49/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 2.49,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-3-70b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 3 70B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 3 70B. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 5,
+    "reviews": 3816,
+    "price": "$2.94/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 2.94,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-3-8b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 3 8B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 3 8B. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.2,
+    "reviews": 3174,
+    "price": "$1.29/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 1.29,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-2-70b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 2 70B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 2 70B. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.3,
+    "reviews": 4947,
+    "price": "$7.88/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 7.88,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "llama-2-7b",
+    "icon": "🦙",
+    "bg": "#E7F3FF",
+    "name": "Llama 2 7B",
+    "lab": "Meta",
+    "org": "Meta",
+    "desc": "Meta's Llama 2 7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.4,
+    "reviews": 1373,
+    "price": "$3.95/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 3.95,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-v3",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-V3",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-V3. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 4248,
+    "price": "$7.79/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 7.79,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-r1",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-R1",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-R1. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.4,
+    "reviews": 3514,
+    "price": "$2.02/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.02,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-coder",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-Coder",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-Coder. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.7,
+    "reviews": 2405,
+    "price": "$9.27/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.27,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-math",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-Math",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-Math. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.9,
+    "reviews": 110,
+    "price": "$5.04/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 5.04,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-vision",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-Vision",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-Vision. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.1,
+    "reviews": 2867,
+    "price": "$8.86/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 8.86,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "deepseek-voice",
+    "icon": "💻",
+    "bg": "#E6F4EA",
+    "name": "DeepSeek-Voice",
+    "lab": "DeepSeek",
+    "org": "DeepSeek",
+    "desc": "DeepSeek's DeepSeek-Voice. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 4936,
+    "price": "$2.55/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 2.55,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-max",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Max",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Max. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 5,
+    "reviews": 2966,
+    "price": "$1.97/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 1.97,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-pro",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Pro",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 5,
+    "reviews": 1762,
+    "price": "$2.76/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.76,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-coder",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Coder",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Coder. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.9,
+    "reviews": 3906,
+    "price": "$1.60/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 1.6,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-math",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Math",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Math. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.5,
+    "reviews": 1649,
+    "price": "$9.80/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 9.8,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-vision",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Vision",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Vision. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.1,
+    "reviews": 3337,
+    "price": "$2.58/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 2.58,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-voice",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Voice",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Voice. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.6,
+    "reviews": 598,
+    "price": "$5.93/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 5.93,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-multimodal",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Multimodal",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Multimodal. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.1,
+    "reviews": 4750,
+    "price": "$3.41/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 3.41,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-enterprise",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Enterprise",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Enterprise. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.9,
+    "reviews": 1301,
+    "price": "$4.14/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 4.14,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "qwen3-mobile",
+    "icon": "🀄",
+    "bg": "#FFF3E0",
+    "name": "Qwen3-Mobile",
+    "lab": "Alibaba",
+    "org": "Alibaba",
+    "desc": "Alibaba's Qwen3-Mobile. Advanced AI model for various tasks.",
+    "tags": [
+      "Math",
+      "Research",
+      "Enterprise"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.4,
+    "reviews": 1737,
+    "price": "$3.93/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 3.93,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-4-1-fast",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-4-1 Fast",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-4-1 Fast. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 3926,
+    "price": "$6.01/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 6.01,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-4-1-pro",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-4-1 Pro",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-4-1 Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.6,
+    "reviews": 4538,
+    "price": "$5.51/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 5.51,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-35",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-3.5",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-3.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.9,
+    "reviews": 3645,
+    "price": "$1.11/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 1.11,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-3",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-3",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-3. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.8,
+    "reviews": 494,
+    "price": "$5.47/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 5.47,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-2",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-2",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-2. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.1,
+    "reviews": 3254,
+    "price": "$6.62/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 6.62,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "grok-1",
+    "icon": "𝕏",
+    "bg": "#F5F5F5",
+    "name": "Grok-1",
+    "lab": "xAI",
+    "org": "xAI",
+    "desc": "xAI's Grok-1. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 919,
+    "price": "$8.42/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 8.42,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "devstral-2",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Devstral 2",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Devstral 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.9,
+    "reviews": 3686,
+    "price": "$8.48/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 8.48,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-large",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral Large",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral Large. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.2,
+    "reviews": 4507,
+    "price": "$7.08/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.08,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-medium",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral Medium",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral Medium. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.2,
+    "reviews": 352,
+    "price": "$0.68/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.68,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-small",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral Small",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral Small. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.7,
+    "reviews": 1549,
+    "price": "$9.34/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 9.34,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-8x7b",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral 8x7B",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral 8x7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.1,
+    "reviews": 4688,
+    "price": "$4.67/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 4.67,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-7b",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral 7B",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral 7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 4272,
+    "price": "$4.32/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 4.32,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-3b",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral 3B",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral 3B. Advanced AI model for various tasks.",
+    "tags": [
+      "Voice",
+      "Video",
+      "Math"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.2,
+    "reviews": 4608,
+    "price": "$2.79/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 2.79,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "mistral-1b",
+    "icon": "🌀",
+    "bg": "#F0F0F0",
+    "name": "Mistral 1B",
+    "lab": "Mistral",
+    "org": "Mistral",
+    "desc": "Mistral's Mistral 1B. Advanced AI model for various tasks.",
+    "tags": [
+      "Video",
+      "Math",
+      "Research"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.4,
+    "reviews": 4530,
+    "price": "$8.42/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 8.42,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "command-r+",
+    "icon": "🔵",
+    "bg": "#E8F5E9",
+    "name": "Command R+",
+    "lab": "Cohere",
+    "org": "Cohere",
+    "desc": "Cohere's Command R+. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 405,
+    "price": "$7.70/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 7.7,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "command-r",
+    "icon": "🔵",
+    "bg": "#E8F5E9",
+    "name": "Command R",
+    "lab": "Cohere",
+    "org": "Cohere",
+    "desc": "Cohere's Command R. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.6,
+    "reviews": 4110,
+    "price": "$3.97/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 3.97,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "embed-english",
+    "icon": "🔵",
+    "bg": "#E8F5E9",
+    "name": "Embed English",
+    "lab": "Cohere",
+    "org": "Cohere",
+    "desc": "Cohere's Embed English. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.5,
+    "reviews": 2600,
+    "price": "$2.06/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.06,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "embed-multilingual",
+    "icon": "🔵",
+    "bg": "#E8F5E9",
+    "name": "Embed Multilingual",
+    "lab": "Cohere",
+    "org": "Cohere",
+    "desc": "Cohere's Embed Multilingual. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 5,
+    "reviews": 3780,
+    "price": "$3.09/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 3.09,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "generate",
+    "icon": "🔵",
+    "bg": "#E8F5E9",
+    "name": "Generate",
+    "lab": "Cohere",
+    "org": "Cohere",
+    "desc": "Cohere's Generate. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.5,
+    "reviews": 539,
+    "price": "$1.32/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 1.32,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "phi-35",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Phi-3.5",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Phi-3.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.9,
+    "reviews": 4299,
+    "price": "$4.67/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 4.67,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "phi-3",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Phi-3",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Phi-3. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.4,
+    "reviews": 3426,
+    "price": "$0.80/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.8,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "phi-2",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Phi-2",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Phi-2. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.6,
+    "reviews": 1285,
+    "price": "$9.97/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.97,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "phi-15",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Phi-1.5",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Phi-1.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.4,
+    "reviews": 1453,
+    "price": "$0.51/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 0.51,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "orca-2",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Orca 2",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Orca 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.6,
+    "reviews": 1054,
+    "price": "$4.75/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 4.75,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "turing-nlg",
+    "icon": "🪟",
+    "bg": "#E3F2FD",
+    "name": "Turing NLG",
+    "lab": "Microsoft",
+    "org": "Microsoft",
+    "desc": "Microsoft's Turing NLG. Advanced AI model for various tasks.",
+    "tags": [
+      "Vision",
+      "Voice",
+      "Video"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.5,
+    "reviews": 4920,
+    "price": "$3.46/1M tk",
+    "types": [
+      "language",
+      "voice"
+    ],
+    "priceStart": 3.46,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "titan-text",
+    "icon": "📦",
+    "bg": "#FFF3E0",
+    "name": "Titan Text",
+    "lab": "Amazon",
+    "org": "Amazon",
+    "desc": "Amazon's Titan Text. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.5,
+    "reviews": 4571,
+    "price": "$3.50/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 3.5,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "titan-embeddings",
+    "icon": "📦",
+    "bg": "#FFF3E0",
+    "name": "Titan Embeddings",
+    "lab": "Amazon",
+    "org": "Amazon",
+    "desc": "Amazon's Titan Embeddings. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.3,
+    "reviews": 1288,
+    "price": "$6.74/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 6.74,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "titan-multimodal",
+    "icon": "📦",
+    "bg": "#FFF3E0",
+    "name": "Titan Multimodal",
+    "lab": "Amazon",
+    "org": "Amazon",
+    "desc": "Amazon's Titan Multimodal. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.3,
+    "reviews": 1371,
+    "price": "$3.54/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 3.54,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "titan-code",
+    "icon": "📦",
+    "bg": "#FFF3E0",
+    "name": "Titan Code",
+    "lab": "Amazon",
+    "org": "Amazon",
+    "desc": "Amazon's Titan Code. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.7,
+    "reviews": 275,
+    "price": "$9.56/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 9.56,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "titan-voice",
+    "icon": "📦",
+    "bg": "#FFF3E0",
+    "name": "Titan Voice",
+    "lab": "Amazon",
+    "org": "Amazon",
+    "desc": "Amazon's Titan Voice. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 5,
+    "reviews": 1564,
+    "price": "$8.86/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 8.86,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "ernie-40",
+    "icon": "🔴",
+    "bg": "#E8EAF6",
+    "name": "Ernie 4.0",
+    "lab": "Baidu",
+    "org": "Baidu",
+    "desc": "Baidu's Ernie 4.0. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 1093,
+    "price": "$5.37/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.37,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "ernie-35",
+    "icon": "🔴",
+    "bg": "#E8EAF6",
+    "name": "Ernie 3.5",
+    "lab": "Baidu",
+    "org": "Baidu",
+    "desc": "Baidu's Ernie 3.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.2,
+    "reviews": 2241,
+    "price": "$6.09/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 6.09,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "ernie-30",
+    "icon": "🔴",
+    "bg": "#E8EAF6",
+    "name": "Ernie 3.0",
+    "lab": "Baidu",
+    "org": "Baidu",
+    "desc": "Baidu's Ernie 3.0. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.3,
+    "reviews": 4976,
+    "price": "$2.55/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.55,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "ernie-20",
+    "icon": "🔴",
+    "bg": "#E8EAF6",
+    "name": "Ernie 2.0",
+    "lab": "Baidu",
+    "org": "Baidu",
+    "desc": "Baidu's Ernie 2.0. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4,
+    "reviews": 3799,
+    "price": "$0.39/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 0.39,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "glm-5",
+    "icon": "🔷",
+    "bg": "#E3F2FD",
+    "name": "GLM-5",
+    "lab": "Zhipu",
+    "org": "Zhipu",
+    "desc": "Zhipu's GLM-5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 2416,
+    "price": "$5.71/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.71,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "glm-47",
+    "icon": "🔷",
+    "bg": "#E3F2FD",
+    "name": "GLM-4.7",
+    "lab": "Zhipu",
+    "org": "Zhipu",
+    "desc": "Zhipu's GLM-4.7. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.8,
+    "reviews": 4363,
+    "price": "$7.93/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.93,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "glm-4",
+    "icon": "🔷",
+    "bg": "#E3F2FD",
+    "name": "GLM-4",
+    "lab": "Zhipu",
+    "org": "Zhipu",
+    "desc": "Zhipu's GLM-4. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.2,
+    "reviews": 4725,
+    "price": "$5.01/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 5.01,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "glm-3",
+    "icon": "🔷",
+    "bg": "#E3F2FD",
+    "name": "GLM-3",
+    "lab": "Zhipu",
+    "org": "Zhipu",
+    "desc": "Zhipu's GLM-3. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.8,
+    "reviews": 450,
+    "price": "$9.74/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 9.74,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "glm-2",
+    "icon": "🔷",
+    "bg": "#E3F2FD",
+    "name": "GLM-2",
+    "lab": "Zhipu",
+    "org": "Zhipu",
+    "desc": "Zhipu's GLM-2. Advanced AI model for various tasks.",
+    "tags": [
+      "Coding",
+      "Vision",
+      "Voice"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.9,
+    "reviews": 601,
+    "price": "$4.68/1M tk",
+    "types": [
+      "language",
+      "code"
+    ],
+    "priceStart": 4.68,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "kimi-k25",
+    "icon": "🌙",
+    "bg": "#F3E5F5",
+    "name": "Kimi K2.5",
+    "lab": "Moonshot",
+    "org": "Moonshot",
+    "desc": "Moonshot's Kimi K2.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 748,
+    "price": "$8.34/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 8.34,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "kimi-k2",
+    "icon": "🌙",
+    "bg": "#F3E5F5",
+    "name": "Kimi K2",
+    "lab": "Moonshot",
+    "org": "Moonshot",
+    "desc": "Moonshot's Kimi K2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.4,
+    "reviews": 4049,
+    "price": "$9.13/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.13,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "kimi-k1",
+    "icon": "🌙",
+    "bg": "#F3E5F5",
+    "name": "Kimi K1",
+    "lab": "Moonshot",
+    "org": "Moonshot",
+    "desc": "Moonshot's Kimi K1. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.7,
+    "reviews": 1624,
+    "price": "$8.66/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 8.66,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "jurassic-2-ultra",
+    "icon": "🟣",
+    "bg": "#F3E5F5",
+    "name": "Jurassic-2 Ultra",
+    "lab": "AI21",
+    "org": "AI21",
+    "desc": "AI21's Jurassic-2 Ultra. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 4524,
+    "price": "$7.98/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 7.98,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "jurassic-2-large",
+    "icon": "🟣",
+    "bg": "#F3E5F5",
+    "name": "Jurassic-2 Large",
+    "lab": "AI21",
+    "org": "AI21",
+    "desc": "AI21's Jurassic-2 Large. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.1,
+    "reviews": 2093,
+    "price": "$7.85/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.85,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "jurassic-2-mid",
+    "icon": "🟣",
+    "bg": "#F3E5F5",
+    "name": "Jurassic-2 Mid",
+    "lab": "AI21",
+    "org": "AI21",
+    "desc": "AI21's Jurassic-2 Mid. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.1,
+    "reviews": 2329,
+    "price": "$9.93/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.93,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "jurassic-2-small",
+    "icon": "🟣",
+    "bg": "#F3E5F5",
+    "name": "Jurassic-2 Small",
+    "lab": "AI21",
+    "org": "AI21",
+    "desc": "AI21's Jurassic-2 Small. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.9,
+    "reviews": 4253,
+    "price": "$7.47/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 7.47,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "nemotron-ultra-253b",
+    "icon": "🟢",
+    "bg": "#E8F5E9",
+    "name": "Nemotron Ultra 253B",
+    "lab": "NVIDIA",
+    "org": "NVIDIA",
+    "desc": "NVIDIA's Nemotron Ultra 253B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 1662,
+    "price": "$7.58/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 7.58,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "nemotron-3",
+    "icon": "🟢",
+    "bg": "#E8F5E9",
+    "name": "Nemotron 3",
+    "lab": "NVIDIA",
+    "org": "NVIDIA",
+    "desc": "NVIDIA's Nemotron 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.1,
+    "reviews": 1617,
+    "price": "$0.76/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.76,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "nemotron-2",
+    "icon": "🟢",
+    "bg": "#E8F5E9",
+    "name": "Nemotron 2",
+    "lab": "NVIDIA",
+    "org": "NVIDIA",
+    "desc": "NVIDIA's Nemotron 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.5,
+    "reviews": 1118,
+    "price": "$9.07/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.07,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "perplexity-pro",
+    "icon": "🔍",
+    "bg": "#E0F7FA",
+    "name": "Perplexity Pro",
+    "lab": "Perplexity",
+    "org": "Perplexity",
+    "desc": "Perplexity's Perplexity Pro. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 3838,
+    "price": "$5.04/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.04,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "perplexity-lite",
+    "icon": "🔍",
+    "bg": "#E0F7FA",
+    "name": "Perplexity Lite",
+    "lab": "Perplexity",
+    "org": "Perplexity",
+    "desc": "Perplexity's Perplexity Lite. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.6,
+    "reviews": 337,
+    "price": "$0.70/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.7,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "perplexity-research",
+    "icon": "🔍",
+    "bg": "#E0F7FA",
+    "name": "Perplexity Research",
+    "lab": "Perplexity",
+    "org": "Perplexity",
+    "desc": "Perplexity's Perplexity Research. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.7,
+    "reviews": 2976,
+    "price": "$2.58/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.58,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "perplexity-academic",
+    "icon": "🔍",
+    "bg": "#E0F7FA",
+    "name": "Perplexity Academic",
+    "lab": "Perplexity",
+    "org": "Perplexity",
+    "desc": "Perplexity's Perplexity Academic. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 4.1,
+    "reviews": 4189,
+    "price": "$7.80/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 7.8,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "inflection-25",
+    "icon": "💜",
+    "bg": "#F3E5F5",
+    "name": "Inflection-2.5",
+    "lab": "Inflection",
+    "org": "Inflection",
+    "desc": "Inflection's Inflection-2.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 3826,
+    "price": "$2.36/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 2.36,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "inflection-2",
+    "icon": "💜",
+    "bg": "#F3E5F5",
+    "name": "Inflection-2",
+    "lab": "Inflection",
+    "org": "Inflection",
+    "desc": "Inflection's Inflection-2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.9,
+    "reviews": 2898,
+    "price": "$2.48/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.48,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "inflection-1",
+    "icon": "💜",
+    "bg": "#F3E5F5",
+    "name": "Inflection-1",
+    "lab": "Inflection",
+    "org": "Inflection",
+    "desc": "Inflection's Inflection-1. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.6,
+    "reviews": 3852,
+    "price": "$5.78/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 5.78,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "olmo-2",
+    "icon": "🏛",
+    "bg": "#ECEFF1",
+    "name": "OLMo 2",
+    "lab": "AllenAI",
+    "org": "AllenAI",
+    "desc": "AllenAI's OLMo 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.4,
+    "reviews": 4177,
+    "price": "$2.85/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 2.85,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "olmo-17",
+    "icon": "🏛",
+    "bg": "#ECEFF1",
+    "name": "OLMo 1.7",
+    "lab": "AllenAI",
+    "org": "AllenAI",
+    "desc": "AllenAI's OLMo 1.7. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4,
+    "reviews": 4135,
+    "price": "$9.95/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.95,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "olmo-1",
+    "icon": "🏛",
+    "bg": "#ECEFF1",
+    "name": "OLMo 1",
+    "lab": "AllenAI",
+    "org": "AllenAI",
+    "desc": "AllenAI's OLMo 1. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.6,
+    "reviews": 2266,
+    "price": "$1.84/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 1.84,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion-35",
+    "icon": "🎨",
+    "bg": "#F3E5F5",
+    "name": "Stable Diffusion 3.5",
+    "lab": "Stability",
+    "org": "Stability",
+    "desc": "Stability's Stable Diffusion 3.5. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4,
+    "reviews": 590,
+    "price": "$3.78/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 3.78,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion-3",
+    "icon": "🎨",
+    "bg": "#F3E5F5",
+    "name": "Stable Diffusion 3",
+    "lab": "Stability",
+    "org": "Stability",
+    "desc": "Stability's Stable Diffusion 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.7,
+    "reviews": 3602,
+    "price": "$9.63/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 9.63,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "stable-diffusion-2",
+    "icon": "🎨",
+    "bg": "#F3E5F5",
+    "name": "Stable Diffusion 2",
+    "lab": "Stability",
+    "org": "Stability",
+    "desc": "Stability's Stable Diffusion 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.4,
+    "reviews": 2902,
+    "price": "$2.45/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.45,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemma-2-27b",
+    "icon": "💎",
+    "bg": "#E8F5E9",
+    "name": "Gemma 2 27B",
+    "lab": "GoogleOpen",
+    "org": "GoogleOpen",
+    "desc": "GoogleOpen's Gemma 2 27B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 1837,
+    "price": "$1.94/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 1.94,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemma-2-9b",
+    "icon": "💎",
+    "bg": "#E8F5E9",
+    "name": "Gemma 2 9B",
+    "lab": "GoogleOpen",
+    "org": "GoogleOpen",
+    "desc": "GoogleOpen's Gemma 2 9B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.7,
+    "reviews": 2041,
+    "price": "$6.95/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 6.95,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemma-2-2b",
+    "icon": "💎",
+    "bg": "#E8F5E9",
+    "name": "Gemma 2 2B",
+    "lab": "GoogleOpen",
+    "org": "GoogleOpen",
+    "desc": "GoogleOpen's Gemma 2 2B. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.4,
+    "reviews": 1219,
+    "price": "$5.60/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 5.6,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gemma-1",
+    "icon": "💎",
+    "bg": "#E8F5E9",
+    "name": "Gemma 1",
+    "lab": "GoogleOpen",
+    "org": "GoogleOpen",
+    "desc": "GoogleOpen's Gemma 1. Advanced AI model for various tasks.",
+    "tags": [
+      "Reasoning",
+      "Coding",
+      "Vision"
+    ],
+    "badge": "",
+    "badgeClass": "",
+    "rating": 5,
+    "reviews": 3673,
+    "price": "$1.02/1M tk",
+    "types": [
+      "language",
+      "vision"
+    ],
+    "priceStart": 1.02,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "dolly-3",
+    "icon": "🧱",
+    "bg": "#FFEBEE",
+    "name": "Dolly 3",
+    "lab": "Databricks",
+    "org": "Databricks",
+    "desc": "Databricks's Dolly 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4,
+    "reviews": 4405,
+    "price": "$5.89/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.89,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "dolly-2",
+    "icon": "🧱",
+    "bg": "#FFEBEE",
+    "name": "Dolly 2",
+    "lab": "Databricks",
+    "org": "Databricks",
+    "desc": "Databricks's Dolly 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.8,
+    "reviews": 4386,
+    "price": "$7.73/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.73,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "granite-3",
+    "icon": "🔵",
+    "bg": "#E3F2FD",
+    "name": "Granite 3",
+    "lab": "IBM",
+    "org": "IBM",
+    "desc": "IBM's Granite 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.3,
+    "reviews": 2837,
+    "price": "$2.69/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 2.69,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "granite-2",
+    "icon": "🔵",
+    "bg": "#E3F2FD",
+    "name": "Granite 2",
+    "lab": "IBM",
+    "org": "IBM",
+    "desc": "IBM's Granite 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.4,
+    "reviews": 4959,
+    "price": "$6.65/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 6.65,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "granite-1",
+    "icon": "🔵",
+    "bg": "#E3F2FD",
+    "name": "Granite 1",
+    "lab": "IBM",
+    "org": "IBM",
+    "desc": "IBM's Granite 1. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.9,
+    "reviews": 3729,
+    "price": "$0.05/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.05,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "falcon-2-11b",
+    "icon": "🦅",
+    "bg": "#E0F2F1",
+    "name": "Falcon 2 11B",
+    "lab": "TII",
+    "org": "TII",
+    "desc": "TII's Falcon 2 11B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 3044,
+    "price": "$9.52/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 9.52,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "falcon-2-7b",
+    "icon": "🦅",
+    "bg": "#E0F2F1",
+    "name": "Falcon 2 7B",
+    "lab": "TII",
+    "org": "TII",
+    "desc": "TII's Falcon 2 7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.6,
+    "reviews": 2357,
+    "price": "$6.16/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 6.16,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "falcon-1",
+    "icon": "🦅",
+    "bg": "#E0F2F1",
+    "name": "Falcon 1",
+    "lab": "TII",
+    "org": "TII",
+    "desc": "TII's Falcon 1. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.8,
+    "reviews": 2052,
+    "price": "$7.10/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.1,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-neox-20b",
+    "icon": "⚡",
+    "bg": "#FFF3E0",
+    "name": "GPT-NeoX 20B",
+    "lab": "EleutherAI",
+    "org": "EleutherAI",
+    "desc": "EleutherAI's GPT-NeoX 20B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.2,
+    "reviews": 3008,
+    "price": "$9.98/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 9.98,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-j-6b",
+    "icon": "⚡",
+    "bg": "#FFF3E0",
+    "name": "GPT-J 6B",
+    "lab": "EleutherAI",
+    "org": "EleutherAI",
+    "desc": "EleutherAI's GPT-J 6B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.3,
+    "reviews": 1426,
+    "price": "$4.52/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 4.52,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "gpt-neo-27b",
+    "icon": "⚡",
+    "bg": "#FFF3E0",
+    "name": "GPT-Neo 2.7B",
+    "lab": "EleutherAI",
+    "org": "EleutherAI",
+    "desc": "EleutherAI's GPT-Neo 2.7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Multimodal",
+      "Reasoning",
+      "Coding"
+    ],
+    "badge": "popular",
+    "badgeClass": "badge-popular",
+    "rating": 4.3,
+    "reviews": 3507,
+    "price": "$2.82/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.82,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "bloom-176b",
+    "icon": "🌍",
+    "bg": "#FFEBEE",
+    "name": "BLOOM 176B",
+    "lab": "BigScience",
+    "org": "BigScience",
+    "desc": "BigScience's BLOOM 176B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.7,
+    "reviews": 1759,
+    "price": "$3.06/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 3.06,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "bloom-7b",
+    "icon": "🌍",
+    "bg": "#FFEBEE",
+    "name": "BLOOM 7B",
+    "lab": "BigScience",
+    "org": "BigScience",
+    "desc": "BigScience's BLOOM 7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.3,
+    "reviews": 1853,
+    "price": "$2.87/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.87,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "abab-6",
+    "icon": "🟡",
+    "bg": "#FFF3E0",
+    "name": "ABAB 6",
+    "lab": "MiniMax",
+    "org": "MiniMax",
+    "desc": "MiniMax's ABAB 6. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.2,
+    "reviews": 883,
+    "price": "$8.84/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 8.84,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "abab-5",
+    "icon": "🟡",
+    "bg": "#FFF3E0",
+    "name": "ABAB 5",
+    "lab": "MiniMax",
+    "org": "MiniMax",
+    "desc": "MiniMax's ABAB 5. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.8,
+    "reviews": 2392,
+    "price": "$2.81/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 2.81,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "hunyuan-3",
+    "icon": "🐧",
+    "bg": "#E0F7FA",
+    "name": "Hunyuan 3",
+    "lab": "Tencent",
+    "org": "Tencent",
+    "desc": "Tencent's Hunyuan 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 4814,
+    "price": "$5.07/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.07,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "hunyuan-2",
+    "icon": "🐧",
+    "bg": "#E0F7FA",
+    "name": "Hunyuan 2",
+    "lab": "Tencent",
+    "org": "Tencent",
+    "desc": "Tencent's Hunyuan 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.7,
+    "reviews": 3612,
+    "price": "$3.26/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 3.26,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "zephyr-7b",
+    "icon": "🤗",
+    "bg": "#FFFDE7",
+    "name": "Zephyr 7B",
+    "lab": "HuggingFace",
+    "org": "HuggingFace",
+    "desc": "HuggingFace's Zephyr 7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.5,
+    "reviews": 2685,
+    "price": "$5.84/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 5.84,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "zephyr-3b",
+    "icon": "🤗",
+    "bg": "#FFFDE7",
+    "name": "Zephyr 3B",
+    "lab": "HuggingFace",
+    "org": "HuggingFace",
+    "desc": "HuggingFace's Zephyr 3B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.7,
+    "reviews": 927,
+    "price": "$7.08/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 7.08,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "cerebras-gpt-13b",
+    "icon": "🧠",
+    "bg": "#FFEBEE",
+    "name": "Cerebras-GPT 13B",
+    "lab": "Cerebras",
+    "org": "Cerebras",
+    "desc": "Cerebras's Cerebras-GPT 13B. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.1,
+    "reviews": 560,
+    "price": "$4.50/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 4.5,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "cerebras-gpt-67b",
+    "icon": "🧠",
+    "bg": "#FFEBEE",
+    "name": "Cerebras-GPT 6.7B",
+    "lab": "Cerebras",
+    "org": "Cerebras",
+    "desc": "Cerebras's Cerebras-GPT 6.7B. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.1,
+    "reviews": 2023,
+    "price": "$1.26/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 1.26,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "palmyra-3",
+    "icon": "✍️",
+    "bg": "#F3E5F5",
+    "name": "Palmyra 3",
+    "lab": "Writer",
+    "org": "Writer",
+    "desc": "Writer's Palmyra 3. Advanced AI model for various tasks.",
+    "tags": [
+      "Flagship",
+      "Agents",
+      "Multimodal"
+    ],
+    "badge": "hot",
+    "badgeClass": "badge-hot",
+    "rating": 4.6,
+    "reviews": 3328,
+    "price": "$1.00/1M tk",
+    "types": [
+      "language",
+      "vision",
+      "code",
+      "voice"
+    ],
+    "priceStart": 1,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  },
+  {
+    "id": "palmyra-2",
+    "icon": "✍️",
+    "bg": "#F3E5F5",
+    "name": "Palmyra 2",
+    "lab": "Writer",
+    "org": "Writer",
+    "desc": "Writer's Palmyra 2. Advanced AI model for various tasks.",
+    "tags": [
+      "Agents",
+      "Multimodal",
+      "Reasoning"
+    ],
+    "badge": "new",
+    "badgeClass": "badge-new",
+    "rating": 4.6,
+    "reviews": 2292,
+    "price": "$0.73/1M tk",
+    "types": [
+      "language"
+    ],
+    "priceStart": 0.73,
+    "isFeatured": false,
+    "isTrending": false,
+    "trendingOrder": 0,
+    "variations": [],
+    "comparison": null,
+    "promptExamples": [
+      {
+        "useCase": "Summarize paper",
+        "prompt": "Summarize this research paper in 3 bullet points..."
+      },
+      {
+        "useCase": "Write code",
+        "prompt": "Write a Python function to calculate factorial..."
+      }
+    ]
+  }
+]
