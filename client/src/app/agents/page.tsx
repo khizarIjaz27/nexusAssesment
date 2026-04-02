@@ -6,6 +6,7 @@ import { ArrowRight, Bot, Check, Layers3, Search, Sparkles, Trash2 } from 'lucid
 import { useAuthStore, useAgentStore } from '@/lib/store';
 import { Model } from '@/lib/types';
 import * as api from '@/lib/api';
+import { useLanguage } from '@/components/providers/language-provider';
 
 const toolOptions = [
   'Web search',
@@ -19,6 +20,7 @@ const toolOptions = [
 ];
 
 export default function AgentsPage() {
+  const { t } = useLanguage();
   const { isAuthenticated, checkAuth } = useAuthStore();
   const { agents, loading, error, fetchAgents, createAgent, deleteAgent } = useAgentStore();
   const [models, setModels] = useState<Model[]>([]);
@@ -124,13 +126,14 @@ export default function AgentsPage() {
           <div className="flex flex-wrap items-center gap-3">
             <div className="text-2xl font-bold tracking-[-0.03em] text-[#1C1A16] font-['Syne']">
               Agent Builder
+              
             </div>
             <div className="rounded-full border border-[#ECEAE4] bg-white px-3 py-1 text-sm text-[#5A5750]">
-              {isAuthenticated ? 'Connected to API-backed agents' : 'Session stored locally until you sign in'}
+              {isAuthenticated ? t('agents.connected') : t('agents.localSession')}
             </div>
             <div className="ml-auto flex items-center gap-2 text-sm text-[#9E9B93]">
-              <Sparkles className="h-4 w-4 text-[#C8622E]" />
-              {loading ? 'Loading agents...' : `${agents.length} saved agents`}
+              <Sparkles className="h-4 w-4 text-[#2563A6]" />
+              {loading ? t('agents.loadingAgents') : t('agents.savedAgents', { count: agents.length })}
             </div>
           </div>
         </div>
@@ -138,21 +141,21 @@ export default function AgentsPage() {
         <div className="grid flex-1 gap-0 xl:grid-cols-[320px_minmax(0,1fr)_330px]">
           <aside className="hidden border-r border-[#ECEAE4] bg-white/90 px-4 py-5 xl:block xl:overflow-y-auto">
             <div className="mb-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">Saved agents</p>
-              <h2 className="mt-1 font-['Syne'] text-lg font-bold text-[#1C1A16]">Manage your workspace</h2>
+              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">{t('agents.savedAgentsLabel')}</p>
+              <h2 className="mt-1 font-['Syne'] text-lg font-bold text-[#1C1A16]">{t('agents.manageWorkspace')}</h2>
             </div>
 
             <div className="rounded-full border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3">
               <div className="flex items-center gap-3">
                 <Search className="h-4 w-4 text-[#9E9B93]" />
-                <span className="text-sm text-[#9E9B93]">Search agents and templates...</span>
+                <span className="text-sm text-[#9E9B93]">{t('agents.searchAgents')}</span>
               </div>
             </div>
 
             <div className="mt-4 space-y-2">
               {agents.length === 0 ? (
                 <div className="rounded-2xl border border-dashed border-[#ECEAE4] bg-[#F9F7F3] p-4 text-sm text-[#9E9B93]">
-                  No agents yet. Create one in the center panel.
+                  {t('agents.noAgents')}
                 </div>
               ) : (
                 agents.map((agent) => (
@@ -161,7 +164,7 @@ export default function AgentsPage() {
                     className="rounded-2xl border border-[#ECEAE4] bg-white p-3 shadow-sm"
                   >
                     <div className="flex items-start gap-3">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FDF1EB] text-[#C8622E]">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFF6FF] text-[#2563A6]">
                         <Bot className="h-4 w-4" />
                       </div>
                       <div className="min-w-0 flex-1">
@@ -176,7 +179,7 @@ export default function AgentsPage() {
                         className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-[#ECEAE4] px-3 py-2 text-xs font-medium text-[#5A5750]"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
-                        Delete
+                        {t('agents.quickDelete')}
                       </button>
                     </div>
                   </div>
@@ -191,20 +194,20 @@ export default function AgentsPage() {
                 <div className="mx-auto flex max-w-4xl flex-col gap-4">
                   <div className="rounded-[32px] border border-[#ECEAE4] bg-white p-6 shadow-[0_12px_40px_rgba(0,0,0,0.05)]">
                     <div className="mb-4 flex items-center justify-center">
-                      <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#EAC7B0] bg-[#FEF6F1] text-[#C8622E]">
+                      <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#B7CCE3] bg-[#F3F8FC] text-[#2563A6]">
                         <Layers3 className="h-6 w-6" />
                       </div>
                     </div>
                     <h1 className="text-center font-['Syne'] text-3xl font-bold tracking-[-0.03em] text-[#1C1A16] md:text-4xl">
-                      Build an AI agent
+                      {t('agents.buildTitle')}
                     </h1>
                     <p className="mx-auto mt-4 max-w-2xl text-center text-base leading-7 text-[#5A5750]">
-                      Pick a model, define the role, attach the tools, and save the agent to your backend account.
+                      {t('agents.buildSubtitle')}
                     </p>
 
                     {!isAuthenticated && (
-                      <div className="mt-6 rounded-[24px] border border-[#EAC7B0] bg-[#FEF6F1] p-4 text-sm text-[#5A5750]">
-                        You can still prototype locally, but signing in will save agents to the API-backed account store.
+                      <div className="mt-6 rounded-[24px] border border-[#B7CCE3] bg-[#F3F8FC] p-4 text-sm text-[#5A5750]">
+                        {t('agents.prototypeNotice')}
                       </div>
                     )}
                   </div>
@@ -212,17 +215,17 @@ export default function AgentsPage() {
                   <div className="rounded-[32px] border border-[#ECEAE4] bg-white p-6 shadow-[0_12px_40px_rgba(0,0,0,0.05)]">
                     <div className="grid gap-4 md:grid-cols-2">
                       <label className="block">
-                        <span className="mb-2 block text-sm font-medium text-[#1C1A16]">Agent name</span>
+                        <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('agents.agentName')}</span>
                         <input
                           value={name}
                           onChange={(e) => setName(e.target.value)}
-                          placeholder="Customer Support Agent"
-                          className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm text-[#1C1A16] outline-none focus:border-[#C8622E]"
+                          placeholder={t('agents.agentNamePlaceholder')}
+                          className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm text-[#1C1A16] outline-none focus:border-[#2563A6]"
                         />
                       </label>
 
                       <label className="block">
-                        <span className="mb-2 block text-sm font-medium text-[#1C1A16]">Model</span>
+                        <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('agents.model')}</span>
                         <select
                           value={modelId}
                           onChange={(e) => {
@@ -234,7 +237,7 @@ export default function AgentsPage() {
                               );
                             }
                           }}
-                          className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm text-[#1C1A16] outline-none focus:border-[#C8622E]"
+                          className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm text-[#1C1A16] outline-none focus:border-[#2563A6]"
                         >
                           {filteredModels.map((model) => (
                             <option key={model.id} value={model.id}>
@@ -246,18 +249,18 @@ export default function AgentsPage() {
                     </div>
 
                     <label className="mt-4 block">
-                      <span className="mb-2 block text-sm font-medium text-[#1C1A16]">System prompt</span>
+                      <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('agents.systemPrompt')}</span>
                       <textarea
                         value={systemPrompt}
                         onChange={(e) => setSystemPrompt(e.target.value)}
                         rows={7}
-                        className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm leading-6 text-[#1C1A16] outline-none focus:border-[#C8622E]"
-                        placeholder="Describe the agent's role, tone, guardrails, and behavior..."
+                        className="w-full rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 text-sm leading-6 text-[#1C1A16] outline-none focus:border-[#2563A6]"
+                        placeholder={t('agents.systemPromptPlaceholder')}
                       />
                     </label>
 
                     <div className="mt-4">
-                      <div className="mb-2 text-sm font-medium text-[#1C1A16]">Tools</div>
+                      <div className="mb-2 text-sm font-medium text-[#1C1A16]">{t('agents.tools')}</div>
                       <div className="flex flex-wrap gap-2">
                         {toolOptions.map((tool) => (
                           <button
@@ -266,8 +269,8 @@ export default function AgentsPage() {
                             onClick={() => toggleTool(tool)}
                             className={`rounded-full border px-3 py-2 text-sm transition-all ${
                               selectedTools.includes(tool)
-                                ? 'border-[#C8622E] bg-[#FDF1EB] text-[#C8622E]'
-                                : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#C8622E]/40'
+                                ? 'border-[#2563A6] bg-[#EFF6FF] text-[#2563A6]'
+                                : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#2563A6]/40'
                             }`}
                           >
                             {selectedTools.includes(tool) ? <Check className="mr-1 inline h-3.5 w-3.5" /> : null}
@@ -288,9 +291,9 @@ export default function AgentsPage() {
                         type="button"
                         onClick={handleCreate}
                         disabled={saving || !name.trim() || !modelId || !systemPrompt.trim()}
-                        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C8622E] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(200,98,46,0.24)] disabled:cursor-not-allowed disabled:opacity-60"
+                        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#2563A6] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(37,99,166,0.24)] disabled:cursor-not-allowed disabled:opacity-60"
                       >
-                        {saving ? 'Saving...' : 'Create agent'}
+                        {saving ? t('agents.saving') : t('agents.createAgent')}
                         <ArrowRight className="h-4 w-4" />
                       </button>
                       <button
@@ -302,7 +305,7 @@ export default function AgentsPage() {
                         }}
                         className="rounded-full border border-[#ECEAE4] px-5 py-3 text-sm font-semibold text-[#5A5750]"
                       >
-                        Reset
+                        {t('common.reset')}
                       </button>
                     </div>
                   </div>
@@ -314,7 +317,7 @@ export default function AgentsPage() {
           <aside className="hidden border-l border-[#ECEAE4] bg-white/90 px-4 py-5 xl:block xl:overflow-y-auto">
             <div className="mb-4">
               <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">Active model</p>
-              <h2 className="mt-1 font-['Syne'] text-lg font-bold text-[#1C1A16]">Selected for this agent</h2>
+              <h2 className="mt-1 font-['Syne'] text-lg font-bold text-[#1C1A16]">{t('agents.selectedForAgent')}</h2>
             </div>
 
             {activeModel ? (
@@ -334,15 +337,15 @@ export default function AgentsPage() {
                 <div className="mt-4 grid grid-cols-3 gap-2">
                   <div className="rounded-2xl border border-[#ECEAE4] bg-white p-3 text-center">
                     <div className="text-sm font-bold text-[#1C1A16]">{activeModel.rating.toFixed(1)}⭐</div>
-                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">Rating</div>
+                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">{t('chat.rating')}</div>
                   </div>
                   <div className="rounded-2xl border border-[#ECEAE4] bg-white p-3 text-center">
                     <div className="text-sm font-bold text-[#1C1A16]">{activeModel.price}</div>
-                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">Price</div>
+                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">{t('chat.price')}</div>
                   </div>
                   <div className="rounded-2xl border border-[#ECEAE4] bg-white p-3 text-center">
                     <div className="text-sm font-bold text-[#1C1A16]">{activeModel.variations.length || 1}</div>
-                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">Versions</div>
+                    <div className="mt-1 text-[11px] uppercase tracking-[0.08em] text-[#9E9B93]">{t('chat.versions')}</div>
                   </div>
                 </div>
 
@@ -356,7 +359,7 @@ export default function AgentsPage() {
               </div>
             ) : (
               <div className="rounded-[28px] border border-dashed border-[#ECEAE4] bg-white p-4 text-sm text-[#9E9B93]">
-                Choose a model from the form to see its details here.
+                {t('agents.chooseModelHint')}
               </div>
             )}
           </aside>
@@ -365,3 +368,4 @@ export default function AgentsPage() {
     </motion.div>
   );
 }
+

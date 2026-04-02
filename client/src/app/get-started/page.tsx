@@ -200,8 +200,8 @@ export default function GetStartedPage() {
             ))}
           </div>
 
-          <div className="mt-5 rounded-2xl border border-[#EAC7B0] bg-[#FEF6F1] p-4">
-            <div className="flex items-center gap-2 text-sm font-semibold text-[#C8622E]">
+          <div className="mt-5 rounded-2xl border border-[#B7CCE3] bg-[#F3F8FC] p-4">
+            <div className="flex items-center gap-2 text-sm font-semibold text-[#2563A6]">
               <Globe2 className="h-4 w-4" />
               Need help choosing?
             </div>
@@ -220,7 +220,7 @@ export default function GetStartedPage() {
                   {loading ? 'Loading models from API...' : 'Guided setup for model selection'}
                 </div>
                 <div className="ml-auto flex items-center gap-2 text-sm text-[#9E9B93]">
-                  <Sparkles className="h-4 w-4 text-[#C8622E]" />
+                  <Sparkles className="h-4 w-4 text-[#2563A6]" />
                   {activeModel?.name}
                 </div>
               </div>
@@ -230,7 +230,7 @@ export default function GetStartedPage() {
               <div className="mx-auto flex max-w-4xl flex-col gap-4">
                 <div className="rounded-[32px] border border-[#ECEAE4] bg-white p-6 shadow-[0_12px_40px_rgba(0,0,0,0.05)]">
                   <div className="mb-4 flex items-center justify-center">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#EAC7B0] bg-[#FEF6F1] text-[#C8622E]">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#B7CCE3] bg-[#F3F8FC] text-[#2563A6]">
                       <Wand2 className="h-6 w-6" />
                     </div>
                   </div>
@@ -242,7 +242,7 @@ export default function GetStartedPage() {
                   </p>
 
                   <div className="mt-6 rounded-[28px] border border-[#ECEAE4] bg-[#F9F7F3] p-4">
-                    <div className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-[#C8622E]">
+                    <div className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-[#2563A6]">
                       What would you like to do today?
                     </div>
                     <div className="grid gap-3 md:grid-cols-3">
@@ -250,7 +250,7 @@ export default function GetStartedPage() {
                         <button
                           key={prompt}
                           onClick={() => setMessage(prompt)}
-                          className="rounded-2xl border border-[#ECEAE4] bg-white p-4 text-left text-sm text-[#1C1A16] interactive hover:border-[#C8622E]/40 hover:bg-[#FDF1EB]"
+                          className="rounded-2xl border border-[#ECEAE4] bg-white p-4 text-left text-sm text-[#1C1A16] interactive hover:border-[#2563A6]/40 hover:bg-[#EFF6FF]"
                         >
                           {prompt}
                         </button>
@@ -291,7 +291,7 @@ export default function GetStartedPage() {
                     <button
                       onClick={handleSend}
                       disabled={!message.trim()}
-                      className="mt-1 inline-flex h-11 items-center justify-center rounded-full bg-[#C8622E] px-4 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(200,98,46,0.24)] interactive disabled:cursor-not-allowed disabled:opacity-50"
+                      className="mt-1 inline-flex h-11 items-center justify-center rounded-full bg-[#2563A6] px-4 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(37,99,166,0.24)] interactive disabled:cursor-not-allowed disabled:opacity-50"
                     >
                       <Send className="mr-2 h-4 w-4" />
                       Send
@@ -302,7 +302,7 @@ export default function GetStartedPage() {
                     {['Use cases', 'Monitor the situation', 'Create a prototype', 'Build a business plan', 'Analyze & research', 'Learn something'].map((chip) => (
                       <button
                         key={chip}
-                        className="rounded-full border border-[#ECEAE4] bg-white px-3 py-1.5 text-xs text-[#5A5750] interactive hover:border-[#C8622E]/40 hover:text-[#C8622E]"
+                        className="rounded-full border border-[#ECEAE4] bg-white px-3 py-1.5 text-xs text-[#5A5750] interactive hover:border-[#2563A6]/40 hover:text-[#2563A6]"
                       >
                         {chip}
                       </button>
@@ -361,7 +361,7 @@ export default function GetStartedPage() {
               </div>
 
               <div className="mt-4 flex gap-2">
-                <button className="flex-1 rounded-full bg-[#C8622E] px-4 py-2.5 text-sm font-semibold text-white interactive">
+                <button className="flex-1 rounded-full bg-[#2563A6] px-4 py-2.5 text-sm font-semibold text-white interactive">
                   Open
                 </button>
                 <button className="flex-1 rounded-full border border-[#ECEAE4] px-4 py-2.5 text-sm font-semibold text-[#5A5750] interactive">
@@ -377,7 +377,7 @@ export default function GetStartedPage() {
                 <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">Trending models</div>
                 <h3 className="mt-1 font-['Syne'] text-lg font-bold text-[#1C1A16]">Quick switch</h3>
               </div>
-              <ArrowUpRight className="h-5 w-5 text-[#C8622E]" />
+              <ArrowUpRight className="h-5 w-5 text-[#2563A6]" />
             </div>
 
               <div className="space-y-2">
@@ -391,8 +391,8 @@ export default function GetStartedPage() {
                     onClick={() => setActiveModelId(model.id)}
                   className={`flex w-full items-center gap-3 rounded-2xl border p-3 text-left transition-all interactive ${
                     model.id === activeModel?.id
-                      ? 'border-[#C8622E] bg-[#FDF1EB]'
-                      : 'border-[#ECEAE4] bg-[#F9F7F3] hover:border-[#C8622E]/40'
+                      ? 'border-[#2563A6] bg-[#EFF6FF]'
+                      : 'border-[#ECEAE4] bg-[#F9F7F3] hover:border-[#2563A6]/40'
                   }`}
                 >
                   <div className={`flex h-10 w-10 items-center justify-center rounded-xl text-lg ${model.bg}`}>
@@ -402,7 +402,7 @@ export default function GetStartedPage() {
                     <div className="truncate text-sm font-semibold text-[#1C1A16]">{model.name}</div>
                     <div className="truncate text-xs text-[#9E9B93]">{model.org}</div>
                   </div>
-                  <div className="text-xs font-semibold text-[#C8622E]">{formatPrice(model.price)}</div>
+                  <div className="text-xs font-semibold text-[#2563A6]">{formatPrice(model.price)}</div>
                 </button>
               ))}
               </div>
@@ -412,3 +412,4 @@ export default function GetStartedPage() {
     </motion.div>
   );
 }
+

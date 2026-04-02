@@ -22,7 +22,7 @@ export function FooterStrip({ className = '' }: FooterStripProps) {
       <div className="container mx-auto px-4 py-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-3">
-            <div className="w-6 h-6 rounded-md bg-[#C8622E] flex items-center justify-center">
+            <div className="w-6 h-6 rounded-md bg-[#2563A6] flex items-center justify-center">
               <svg
                 className="w-4 h-4 text-white"
                 fill="none"
@@ -60,3 +60,4 @@ export function FooterStrip({ className = '' }: FooterStripProps) {
     </footer>
   );
 }
+

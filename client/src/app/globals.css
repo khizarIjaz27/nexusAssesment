@@ -1,22 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  --accent: #C8622E;
-  --bg: #F4F2EE;
-  --text: #1C1A16;
-  --blue: #1E4DA8;
-  --teal: #0A5E49;
-  --amber: #8A5A00;
-  --rose: #9B2042;
-  --green: #2E9E5B;
-  --bg2: #ECEAE4;
-  --text2: #5A5750;
-  --text3: #9E9B93;
+  --accent: #2563a6;
+  --accent-strong: #1f4f85;
+  --bg: #f5f1ea;
+  --surface: #fffdf9;
+  --surface-2: #f0e9df;
+  --text: #181613;
+  --text2: #5f584f;
+  --text3: #948a7b;
+  --line: #e6ddd1;
+  --blue: #365f91;
+  --teal: #2c6a62;
+  --amber: #8c642d;
+  --rose: #8f3f58;
+  --green: #3d8c63;
+  --bg2: #ece4d8;
 }
 
 /* Base styles */
 body {
-  @apply bg-[#F4F2EE] text-[#1C1A16];
+  background:
+    radial-gradient(circle at top, rgba(37, 99, 166, 0.08), transparent 30%),
+    linear-gradient(180deg, #f7f3ed 0%, #f3eee6 100%);
+  color: var(--text);
   font-family: "Segoe UI", Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -145,10 +152,10 @@ h1, h2, h3, h4, h5, h6 {
 
 @keyframes micPulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(200, 98, 46, 0.4);
+    box-shadow: 0 0 0 0 rgba(37, 99, 166, 0.35);
   }
   70% {
-    box-shadow: 0 0 0 10px rgba(200, 98, 46, 0);
+    box-shadow: 0 0 0 10px rgba(37, 99, 166, 0);
   }
   100% {
     box-shadow: 0 0 0 0 rgba(200, 98, 46, 0);
@@ -266,9 +273,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .badge-hot {
   @apply px-2 py-1 text-xs font-medium rounded-full;
-  background-color: rgba(200, 98, 46, 0.1);
+  background-color: rgba(37, 99, 166, 0.1);
   color: var(--accent);
-  border: 1px solid rgba(200, 98, 46, 0.2);
+  border: 1px solid rgba(37, 99, 166, 0.2);
 }
 
 .badge-open {
@@ -316,9 +323,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .t-accent {
   @apply px-3 py-1 text-sm font-medium rounded-full;
-  background-color: rgba(200, 98, 46, 0.1);
+  background-color: rgba(37, 99, 166, 0.1);
   color: var(--accent);
-  border: 1px solid rgba(200, 98, 46, 0.2);
+  border: 1px solid rgba(37, 99, 166, 0.2);
 }
 
 /* Hover states */
@@ -332,7 +339,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Gradient backgrounds */
 .gradient-primary {
-  background: linear-gradient(135deg, var(--accent) 0%, #E07C3C 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, #3d86c7 100%);
 }
 
 .gradient-blue {
@@ -360,13 +367,14 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Selection color */
 ::selection {
-  background-color: rgba(200, 98, 46, 0.2);
+  background-color: rgba(37, 99, 166, 0.2);
   color: var(--text);
 }
 
 /* Focus styles */
 :focus-visible {
-  @apply outline-none ring-2 ring-[#C8622E] ring-offset-2 ring-offset-[#F4F2EE];
+  @apply outline-none ring-2 ring-[color:var(--accent)] ring-offset-2;
+  ring-offset-color: var(--surface);
 }
 
 /* Smooth transitions */

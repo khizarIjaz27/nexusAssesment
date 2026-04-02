@@ -25,7 +25,7 @@ export function ModelSidebarItem({
       onClick={onClick}
       className={`
         w-full flex items-start gap-3 p-3 rounded-lg
-        ${isActive ? 'bg-[#C8622E] text-white' : 'bg-white text-[#1C1A16] hover:bg-[#F4F2EE]'}
+        ${isActive ? 'bg-[#2563A6] text-white' : 'bg-white text-[#1C1A16] hover:bg-[#F4F2EE]'}
         transition-all duration-200
         interactive
       `}
@@ -46,7 +46,7 @@ export function ModelSidebarItem({
         <motion.div
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
-          className="w-2 h-2 rounded-full bg-[#C8622E]"
+          className="w-2 h-2 rounded-full bg-[#2563A6]"
         />
       )}
     </motion.button>

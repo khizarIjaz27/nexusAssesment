@@ -13,6 +13,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useAuthStore } from '@/lib/store';
+import { useLanguage } from '@/components/providers/language-provider';
 
 const demoCredentials = [
   { label: 'Builder', email: 'builder@nexusai.dev', password: 'password123' },
@@ -20,6 +21,7 @@ const demoCredentials = [
 ];
 
 export default function LoginPage() {
+  const { t } = useLanguage();
   const { login, register, loading, error, isAuthenticated, clearError, checkAuth } = useAuthStore();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -66,41 +68,40 @@ export default function LoginPage() {
           >
               <div className="flex items-center justify-between gap-3">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#ECEAE4] bg-[#F9F7F3] px-3 py-1 text-xs text-[#5A5750]">
-                  <Sparkles className="h-3.5 w-3.5 text-[#C8622E]" />
-                  Backend auth enabled
+                  <Sparkles className="h-3.5 w-3.5 text-[#2563A6]" />
+                  {t('login.backendEnabled')}
                 </div>
                 <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
                   <ShieldCheck className="h-3.5 w-3.5" />
-                  Secure session
+                  {t('login.secureSession')}
                 </div>
               </div>
             {isAuthenticated ? (
               <div className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
-                You&apos;re signed in. This page will stay open so you can keep using the form or switch accounts.
+                {t('login.signedInNotice')}
               </div>
             ) : null}
 
             <div className="mt-8 max-w-xl">
               <h1 className="font-['Syne'] text-4xl font-bold tracking-[-0.05em] text-[#1C1A16] md:text-6xl">
-                Sign in to NexusAI
+                {t('login.title')}
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-7 text-[#5A5750] md:text-lg">
-                Continue into Chat Hub, Get Started, and your saved workspace with one login.
-                Your session is stored by the backend and checked on page load.
+                {t('login.subtitle')}
               </p>
             </div>
 
             <div className="mt-8 grid gap-3 sm:grid-cols-3">
               {[
-                'Keep chat history',
-                'Save model choices',
-                'Access saved agents',
+                t('login.keepChatHistory'),
+                t('login.saveModelChoices'),
+                t('login.accessSavedAgents'),
               ].map((item) => (
                 <div
                   key={item}
                   className="rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] p-4 text-sm text-[#5A5750]"
                 >
-                  <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-xl bg-white text-[#C8622E]">
+                  <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-xl bg-white text-[#2563A6]">
                     <CheckCircle2 className="h-4 w-4" />
                   </div>
                   {item}
@@ -110,7 +111,7 @@ export default function LoginPage() {
 
             <div className="mt-8 rounded-[28px] border border-[#ECEAE4] bg-[#F9F7F3] p-4">
               <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                Demo accounts
+                {t('login.demoAccounts')}
               </div>
               <div className="mt-3 grid gap-3 md:grid-cols-2">
                 {demoCredentials.map((demo) => (
@@ -122,7 +123,7 @@ export default function LoginPage() {
                       setPassword(demo.password);
                       setShowRegister(false);
                     }}
-                    className="rounded-2xl border border-[#ECEAE4] bg-white p-4 text-left interactive hover:border-[#C8622E]/40 hover:bg-[#FFF7F2]"
+                    className="rounded-2xl border border-[#ECEAE4] bg-white p-4 text-left interactive hover:border-[#2563A6]/40 hover:bg-[#FFF7F2]"
                   >
                     <div className="text-sm font-semibold text-[#1C1A16]">{demo.label}</div>
                     <div className="mt-1 text-xs text-[#9E9B93]">{demo.email}</div>
@@ -141,32 +142,32 @@ export default function LoginPage() {
             <div className="flex items-center justify-between gap-4">
               <div>
                 <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Account access
+                  {t('login.accountAccess')}
                 </div>
                 <h2 className="mt-1 font-['Syne'] text-2xl font-bold text-[#1C1A16]">
-                  {showRegister ? 'Create your account' : 'Welcome back'}
+                  {showRegister ? t('login.createAccount') : t('login.welcomeBack')}
                 </h2>
               </div>
               <button
                 type="button"
                 onClick={() => setShowRegister((v) => !v)}
-                className="rounded-full border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-2 text-sm font-medium text-[#5A5750] interactive hover:border-[#C8622E]/30 hover:text-[#C8622E]"
+                className="rounded-full border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-2 text-sm font-medium text-[#5A5750] interactive hover:border-[#2563A6]/30 hover:text-[#2563A6]"
               >
-                {showRegister ? 'Switch to sign in' : 'Need an account?'}
+                {showRegister ? t('login.switchToSignIn') : t('login.needAccount')}
               </button>
             </div>
 
             <form onSubmit={handleSubmit} className="mt-8 space-y-4">
               {showRegister && (
                 <label className="block">
-                  <span className="mb-2 block text-sm font-medium text-[#1C1A16]">Name</span>
-                  <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#C8622E]">
+                  <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('login.name')}</span>
+                  <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#2563A6]">
                     <Sparkles className="h-4 w-4 text-[#9E9B93]" />
                     <input
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       type="text"
-                      placeholder="Your name"
+                      placeholder={t('login.namePlaceholder')}
                       className="w-full border-0 bg-transparent text-sm text-[#1C1A16] outline-none placeholder:text-[#9E9B93]"
                     />
                   </div>
@@ -174,37 +175,37 @@ export default function LoginPage() {
               )}
 
               <label className="block">
-                <span className="mb-2 block text-sm font-medium text-[#1C1A16]">Email</span>
-                <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#C8622E]">
+                <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('login.email')}</span>
+                <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#2563A6]">
                   <Mail className="h-4 w-4 text-[#9E9B93]" />
                   <input
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     type="email"
                     autoComplete="email"
-                    placeholder="you@example.com"
+                    placeholder={t('login.emailPlaceholder')}
                     className="w-full border-0 bg-transparent text-sm text-[#1C1A16] outline-none placeholder:text-[#9E9B93]"
                   />
                 </div>
               </label>
 
               <label className="block">
-                <span className="mb-2 block text-sm font-medium text-[#1C1A16]">Password</span>
-                <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#C8622E]">
+                <span className="mb-2 block text-sm font-medium text-[#1C1A16]">{t('login.password')}</span>
+                <div className="flex items-center gap-3 rounded-2xl border border-[#ECEAE4] bg-[#F9F7F3] px-4 py-3 focus-within:border-[#2563A6]">
                   <LockKeyhole className="h-4 w-4 text-[#9E9B93]" />
                   <input
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     type={showPassword ? 'text' : 'password'}
                     autoComplete={showRegister ? 'new-password' : 'current-password'}
-                    placeholder="Enter your password"
+                    placeholder={t('login.passwordPlaceholder')}
                     className="w-full border-0 bg-transparent text-sm text-[#1C1A16] outline-none placeholder:text-[#9E9B93]"
                   />
                   <button
                     type="button"
                     onClick={() => setShowPassword((v) => !v)}
                     className="text-[#9E9B93] transition hover:text-[#1C1A16]"
-                    aria-label={showPassword ? 'Hide password' : 'Show password'}
+                    aria-label={showPassword ? t('login.hidePassword') : t('login.showPassword')}
                   >
                     {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                   </button>
@@ -213,11 +214,11 @@ export default function LoginPage() {
 
               <div className="flex items-center justify-between gap-3 text-sm">
                 <label className="flex items-center gap-2 text-[#5A5750]">
-                  <input type="checkbox" className="h-4 w-4 accent-[#C8622E]" />
-                  Remember this device
+                  <input type="checkbox" className="h-4 w-4 accent-[#2563A6]" />
+                  {t('login.rememberDevice')}
                 </label>
-                <button type="button" className="text-[#C8622E] hover:underline">
-                  Forgot password?
+                <button type="button" className="text-[#2563A6] hover:underline">
+                  {t('login.forgotPassword')}
                 </button>
               </div>
 
@@ -230,19 +231,19 @@ export default function LoginPage() {
               <button
                 type="submit"
                 disabled={!canSubmit || loading}
-                className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#C8622E] to-[#A34D1E] px-5 py-3.5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(200,98,46,0.24)] interactive disabled:cursor-not-allowed disabled:opacity-60"
+                className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#2563A6] to-[#1F4F85] px-5 py-3.5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(37,99,166,0.24)] interactive disabled:cursor-not-allowed disabled:opacity-60"
               >
-                {loading ? 'Please wait...' : showRegister ? 'Create account' : 'Sign in'}
+                {loading ? t('login.pleaseWait') : showRegister ? t('login.createAccountCta') : t('common.signIn')}
                 <ArrowRight className="ml-2 h-4 w-4" />
               </button>
             </form>
 
             <div className="mt-6 rounded-[24px] border border-[#ECEAE4] bg-[#F9F7F3] p-4">
-              <div className="text-sm font-semibold text-[#1C1A16]">API-backed flow</div>
+              <div className="text-sm font-semibold text-[#1C1A16]">{t('login.apiBackedFlow')}</div>
               <div className="mt-2 space-y-2 text-sm leading-6 text-[#5A5750]">
-                <p>1. Sign in or create an account.</p>
-                <p>2. The backend issues a JWT and stores it in the browser.</p>
-                <p>3. You are redirected to Get Started automatically.</p>
+                <p>{t('login.flowStep1')}</p>
+                <p>{t('login.flowStep2')}</p>
+                <p>{t('login.flowStep3')}</p>
               </div>
             </div>
           </motion.section>
@@ -251,3 +252,4 @@ export default function LoginPage() {
     </div>
   );
 }
+

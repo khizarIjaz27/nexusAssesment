@@ -84,7 +84,7 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
       case 'updates':
         return (
           <div className="space-y-3">
-            <div className="text-[#C8622E] text-sm font-medium mb-2">Latest Updates</div>
+            <div className="text-[#2563A6] text-sm font-medium mb-2">Latest Updates</div>
             <div className="text-[#5A5750] text-sm">Check back for new features and improvements.</div>
           </div>
         );
@@ -101,7 +101,7 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
               ];
               return (
                 <div key={i} className="flex gap-3">
-                  <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#F4F2EE] text-[#C8622E] font-bold text-lg">
+                  <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#F4F2EE] text-[#2563A6] font-bold text-lg">
                     {i + 1}
                   </span>
                   <p className="text-sm text-[#5A5750] flex-1">{steps[i]}</p>
@@ -121,8 +121,8 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
               <p className="text-[#8A5A00] font-bold mb-1">Pro $49</p>
               <p className="text-xs text-[#5A5750]">Unlimited requests • Priority support</p>
             </div>
-            <div className="p-4 bg-[#FDF1EB] rounded-lg border border-dashed border-[#C8622E]">
-              <p className="text-[#C8622E] font-bold mb-1">Enterprise</p>
+            <div className="p-4 bg-[#EFF6FF] rounded-lg border border-dashed border-[#2563A6]">
+              <p className="text-[#2563A6] font-bold mb-1">Enterprise</p>
               <p className="text-xs text-[#5A5750]">Custom pricing • Dedicated support</p>
             </div>
           </div>
@@ -141,7 +141,7 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
               ];
               return (
                 <div key={i} className="flex gap-3">
-                  <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#F4F2EE] text-[#C8622E] font-bold text-lg">
+                  <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#F4F2EE] text-[#2563A6] font-bold text-lg">
                     {i + 1}
                   </span>
                   <p className="text-sm text-[#5A5750] flex-1">{agentSteps[i]}</p>
@@ -241,7 +241,7 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id as TabType)}
                     className={`flex-1 px-4 py-3 font-medium text-sm transition-colors relative ${
-                      activeTab === tab.id ? 'text-[#C8622E]' : 'text-[#5A5750]'
+                      activeTab === tab.id ? 'text-[#2563A6]' : 'text-[#5A5750]'
                     }`}
                   >
                     {tab.label}
@@ -250,7 +250,7 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
                         layoutId="underline"
                         initial={{ width: 0 }}
                         animate={{ width: '100%' }}
-                        className="absolute bottom-0 left-0 h-0.5 bg-[#C8622E] rounded-t"
+                        className="absolute bottom-0 left-0 h-0.5 bg-[#2563A6] rounded-t"
                       />
                     )}
                   </button>
@@ -268,3 +268,4 @@ export function ModelModal({ isOpen, onClose, modelId }: ModelModalProps) {
     </AnimatePresence>
   );
 }
+

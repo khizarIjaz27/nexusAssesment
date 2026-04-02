@@ -17,7 +17,7 @@ const sizeClasses = {
 
 const avatarColors = [
   'bg-[#10A37F]',
-  'bg-[#C8622A]',
+  'bg-[#2563A6]',
   'bg-[#4285F4]',
   'bg-[#0866FF]',
   'bg-[#2E9E5B]',
@@ -51,6 +51,16 @@ const avatarColors = [
 
 const getColor = (index: number) => avatarColors[index % avatarColors.length];
 
+const hashString = (value: string) => {
+  let hash = 0;
+
+  for (let index = 0; index < value.length; index += 1) {
+    hash = (hash * 31 + value.charCodeAt(index)) >>> 0;
+  }
+
+  return hash;
+};
+
 export function Avatar({
   src,
   alt,
@@ -61,7 +71,8 @@ export function Avatar({
   className = '',
   ...props
 }: AvatarProps) {
-  const colorIndex = Math.floor(Math.random() * avatarColors.length);
+  const seed = initials ?? alt ?? src ?? (icon ? 'icon' : 'avatar');
+  const colorIndex = hashString(seed) % avatarColors.length;
 
   if (loading) {
     return (
@@ -124,3 +135,4 @@ export function Avatar({
     />
   );
 }
+

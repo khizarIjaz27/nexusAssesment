@@ -47,7 +47,7 @@ export function ModelSearchBar({
         className={`
           w-full pl-10 pr-32 py-3
           bg-white
-          border ${isFocused ? 'border-[#C8622E] ring-2 ring-[#C8622E]/20' : 'border-[#ECEAE4]'}
+          border ${isFocused ? 'border-[#2563A6] ring-2 ring-[#2563A6]/20' : 'border-[#ECEAE4]'}
           rounded-xl
           text-[#1C1A16]
           placeholder:text-[#9E9B93]
@@ -96,7 +96,7 @@ export function ModelSearchBar({
           whileHover={{ scale: 1.05 }}
           onClick={() => onSearch && searchValue ? onSearch() : null}
           disabled={!onSearch || !searchValue}
-          className="px-4 py-2.5 bg-gradient-to-r from-[#C8622E] to-[#E07C3C] text-white font-medium rounded-lg hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+          className="px-4 py-2.5 bg-gradient-to-r from-[#2563A6] to-[#3D86C7] text-white font-medium rounded-lg hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
         >
           Go
         </motion.button>

@@ -15,7 +15,7 @@ const colorClasses = {
   teal: 'border-l-[#0A5E49]',
   amber: 'border-l-[#8A5A00]',
   rose: 'border-l-[#9B2042]',
-  accent: 'border-l-[#C8622E]',
+  accent: 'border-l-[#2563A6]',
 };
 
 const sizeClasses = {
@@ -73,3 +73,4 @@ export function StatCard({
     </motion.div>
   );
 }
+

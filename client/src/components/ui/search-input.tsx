@@ -82,7 +82,7 @@ export function SearchInput({
           ${searchValue ? 'pr-10' : 'pr-10'}
           py-2.5
           bg-white
-          border ${isFocused ? 'border-[#C8622E] ring-2 ring-[#C8622E]/50' : 'border-[#ECEAE4]'}
+          border ${isFocused ? 'border-[#2563A6] ring-2 ring-[#2563A6]/50' : 'border-[#ECEAE4]'}
           rounded-xl
           text-[#1C1A16]
           placeholder:text-[#9E9B93]
@@ -110,3 +110,4 @@ export function SearchInput({
     </div>
   );
 }
+

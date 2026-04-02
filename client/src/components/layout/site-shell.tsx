@@ -2,48 +2,32 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-
-const languages = [
-  { code: "en", name: "English" },
-  { code: "es", name: "Spanish" },
-  { code: "fr", name: "French" },
-  { code: "de", name: "German" },
-  { code: "zh", name: "Chinese" },
-  { code: "ja", name: "Japanese" },
-  { code: "ko", name: "Korean" },
-  { code: "ru", name: "Russian" },
-  { code: "ar", name: "Arabic" },
-  { code: "pt", name: "Portuguese" },
-  { code: "it", name: "Italian" },
-  { code: "nl", name: "Dutch" },
-  { code: "hi", name: "Hindi" },
-  { code: "tr", name: "Turkish" },
-  { code: "pl", name: "Polish" },
-];
+import { useLanguage } from "@/components/providers/language-provider";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
-  const [selectedLanguage, setSelectedLanguage] = useState(languages[0]);
   const [isLangDropdownOpen, setIsLangDropdownOpen] = useState(false);
+  const { language, setLanguage, t, languages, direction } = useLanguage();
+  const selectedLanguage = languages.find((item) => item.code === language) ?? languages[0];
 
   const navLinks = [
-    { name: "Chat Hub", path: "/chat" },
-    { name: "Marketplace", path: "/marketplace" },
-    { name: "Agents", path: "/agents" },
-    { name: "Research", path: "/research" },
+    { name: t("nav.chatHub"), path: "/chat" },
+    { name: t("nav.marketplace"), path: "/marketplace" },
+    { name: t("nav.agents"), path: "/agents" },
+    { name: t("nav.research"), path: "/research" },
   ];
 
   const footerLinks = [
-    { name: "Models", path: "/marketplace" },
-    { name: "Research", path: "/research" },
-    { name: "API", path: "/api" },
-    { name: "Privacy", path: "/privacy" },
-    { name: "Terms", path: "/terms" },
+    { name: t("nav.models"), path: "/marketplace" },
+    { name: t("nav.research"), path: "/research" },
+    { name: t("nav.api"), path: "/api" },
+    { name: t("nav.privacy"), path: "/privacy" },
+    { name: t("nav.terms"), path: "/terms" },
   ];
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <header className="sticky top-0 z-50 border-b border-[#ECEAE4] bg-[#F4F2EE]/90 backdrop-blur-14px">
+    <div className="min-h-screen flex flex-col" dir={direction}>
+      <header className="sticky top-0 z-50 border-b border-[color:var(--line)] bg-[rgba(255,253,249,0.82)] backdrop-blur-14px">
         <div className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between gap-4">
             <button
@@ -51,7 +35,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               onClick={() => router.push("/")}
               className="flex items-center gap-2"
             >
-              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#C8622E] text-white">
+              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[linear-gradient(135deg,#1e1b18,#4a443c)] text-white shadow-[0_10px_20px_rgba(24,22,19,0.18)]">
                 AI
               </div>
               <span className="text-xl font-bold font-['Syne'] text-[#1C1A16]">
@@ -77,7 +61,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 <button
                   type="button"
                   onClick={() => setIsLangDropdownOpen((open) => !open)}
-                  className="flex items-center gap-2 rounded-lg border border-[#ECEAE4] px-3 py-1.5 interactive hover:border-[#9E9B93]"
+                  className="flex items-center gap-2 rounded-xl border border-[color:var(--line)] bg-[rgba(255,255,255,0.78)] px-3 py-1.5 shadow-sm interactive hover:border-[color:var(--text3)]"
                 >
                   <span className="text-sm font-medium">
                     {selectedLanguage.code.toUpperCase()}
@@ -98,20 +82,20 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 </button>
 
                 {isLangDropdownOpen && (
-                  <div className="absolute right-0 top-full z-50 mt-2 w-48 rounded-xl border border-[#ECEAE4] bg-white py-2 shadow-lg animate-fadeUp">
+                  <div className="absolute right-0 top-[calc(100%+0.5rem)] z-50 min-w-[220px] max-h-[min(70vh,28rem)] overflow-y-auto rounded-2xl border border-[color:var(--line)] bg-[rgba(255,253,249,0.98)] py-2 shadow-[0_22px_48px_rgba(24,22,19,0.14)] origin-top-right animate-fadeUp">
                     {languages.map((lang) => (
                       <button
                         key={lang.code}
                         type="button"
                         onClick={() => {
-                          setSelectedLanguage(lang);
+                          setLanguage(lang.code);
                           setIsLangDropdownOpen(false);
                         }}
-                        className="flex w-full items-center gap-3 px-4 py-2 interactive hover:bg-[#F4F2EE]"
+                        className="flex w-full items-center gap-3 px-4 py-2.5 text-left interactive hover:bg-[#F4F2EE]"
                       >
-                        <span className="font-medium">{lang.name}</span>
+                        <span className="font-medium">{lang.nativeName}</span>
                         {lang.code === selectedLanguage.code && (
-                          <span className="ml-auto text-[#C8622E]">OK</span>
+                          <span className="ml-auto text-[color:var(--accent)]">OK</span>
                         )}
                       </button>
                     ))}
@@ -122,17 +106,17 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               <button
                 type="button"
                 onClick={() => router.push("/login")}
-                className="px-4 py-2 text-sm font-medium text-[#5A5750] interactive hover:text-[#1C1A16]"
+                className="px-4 py-2 text-sm font-medium text-[color:var(--text2)] interactive hover:text-[color:var(--text)]"
               >
-                Sign in
+                {t("common.signIn")}
               </button>
 
               <button
                 type="button"
                 onClick={() => router.push("/get-started")}
-                className="rounded-lg bg-gradient-to-r from-[#C8622E] to-[#E07C3C] px-5 py-2 font-medium text-white interactive hover:shadow-lg"
+                className="rounded-xl bg-[linear-gradient(135deg,var(--accent),#3d86c7)] px-5 py-2 font-medium text-white shadow-[0_12px_24px_rgba(37,99,166,0.24)] interactive hover:shadow-[0_16px_28px_rgba(37,99,166,0.28)]"
               >
-                Get Started
+                {t("common.getStarted")}
               </button>
             </div>
           </div>
@@ -141,11 +125,11 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
       <main className="flex-1">{children}</main>
 
-      <footer className="bg-[#1C1A16] text-white">
+      <footer className="bg-[linear-gradient(180deg,#1c1815,#141210)] text-white">
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
             <div className="flex items-center gap-2">
-              <div className="flex h-6 w-6 items-center justify-center rounded-md bg-[#C8622E] text-xs font-semibold text-white">
+              <div className="flex h-6 w-6 items-center justify-center rounded-md bg-[color:var(--accent)] text-xs font-semibold text-white">
                 AI
               </div>
               <span className="text-lg font-bold font-['Syne']">
@@ -168,10 +152,11 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           </div>
 
           <div className="mt-6 border-t border-[#2E2C28] pt-6 text-center text-sm text-[#9E9B93]">
-            <p>Copyright 2026 NexusAI. Model data is updated regularly.</p>
+            <p>{t("footer.copyright")}</p>
           </div>
         </div>
       </footer>
     </div>
   );
 }
+

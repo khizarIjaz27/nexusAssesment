@@ -4,8 +4,10 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import * as api from '@/lib/api';
 import { ResearchItem } from '@/lib/types';
+import { useLanguage } from '@/components/providers/language-provider';
 
 export default function ResearchPage() {
+  const { t } = useLanguage();
   const [researchItems, setResearchItems] = useState<ResearchItem[]>([]);
   const [loading, setLoading] = useState(false);
 
@@ -33,10 +35,10 @@ export default function ResearchPage() {
         {/* Header */}
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold font-['Syne'] text-[#1C1A16] mb-2">
-            AI Research Feed
+            {t('research.title')}
           </h1>
           <p className="text-[#5A5750] max-w-2xl mx-auto">
-            Stay updated with the latest developments, breakthroughs, and trends in AI research from leading labs and institutions.
+            {t('research.subtitle')}
           </p>
         </div>
 
@@ -44,7 +46,7 @@ export default function ResearchPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {loading && researchItems.length === 0 ? (
             <div className="rounded-xl border border-[#ECEAE4] bg-white p-6 text-[#5A5750]">
-              Loading research feed...
+              {t('research.loading')}
             </div>
           ) : null}
           {researchItems.map((item, index) => (
@@ -58,7 +60,7 @@ export default function ResearchPage() {
             >
               {/* Date display */}
               <div className="flex items-center gap-2 mb-3">
-                <div className="text-3xl font-bold text-[#C8622E]">
+                <div className="text-3xl font-bold text-[#2563A6]">
                   {new Date(item.date).getDate()}
                 </div>
                 <div>
@@ -91,3 +93,4 @@ export default function ResearchPage() {
     </motion.div>
   );
 }
+

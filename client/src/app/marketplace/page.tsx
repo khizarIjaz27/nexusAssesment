@@ -13,6 +13,7 @@ import { ModelGrid } from '@/components/sections/model-grid';
 import { SearchInput } from '@/components/ui/search-input';
 import { Model, Lab } from '@/lib/types';
 import * as api from '@/lib/api';
+import { useLanguage } from '@/components/providers/language-provider';
 
 const typeChips = [
   { label: 'All', value: 'all' },
@@ -87,6 +88,7 @@ function matchesLicense(model: Model, ids: string[]) {
 }
 
 export default function MarketplacePage() {
+  const { t } = useLanguage();
   const [search, setSearch] = useState('');
   const [activeType, setActiveType] = useState<(typeof typeChips)[number]['value']>('all');
   const [activeLab, setActiveLab] = useState('all');
@@ -196,32 +198,32 @@ export default function MarketplacePage() {
         <div className="mx-auto max-w-[1600px] px-4 py-4 md:px-6">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <div className="flex items-center gap-2 text-sm text-[#C8622E]">
+              <div className="flex items-center gap-2 text-sm text-[#2563A6]">
                 <Sparkles className="h-4 w-4" />
-                Marketplace
+                {t('marketplace.badge')}
               </div>
               <h1 className="font-['Syne'] text-2xl font-bold tracking-[-0.03em] text-[#1C1A16] md:text-3xl">
-                Model Marketplace
+                {t('marketplace.title')}
               </h1>
               <p className="mt-1 text-sm text-[#5A5750]">
-                  {loading ? 'Loading model catalog from API...' : `Browse and compare ${totalCount}+ AI models from top providers`}
+                  {loading ? t('marketplace.loadingCatalog') : t('marketplace.subtitle', { count: totalCount })}
               </p>
             </div>
 
             <div className="flex w-full items-center gap-2 lg:max-w-[640px]">
               <SearchInput
-                placeholder="Search models, capabilities..."
+                placeholder={t('marketplace.searchPlaceholder')}
                 value={search}
                 onChange={setSearch}
                 fullWidth
               />
-              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title="Voice search">
+              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title={t('marketplace.voiceSearch')}>
                 <Mic className="h-4 w-4" />
               </button>
-              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title="Attach file">
+              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title={t('marketplace.attachFile')}>
                 <Paperclip className="h-4 w-4" />
               </button>
-              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title="Upload image">
+              <button className="rounded-full border border-[#ECEAE4] bg-white p-2.5 text-[#9E9B93] interactive" title={t('marketplace.uploadImage')}>
                 <ImageIcon className="h-4 w-4" />
               </button>
             </div>
@@ -234,8 +236,8 @@ export default function MarketplacePage() {
                 onClick={() => setActiveType(chip.value)}
                 className={`rounded-full border px-4 py-2 text-sm font-medium transition-all interactive ${
                   activeType === chip.value
-                    ? 'border-[#C8622E] bg-[#FDF1EB] text-[#C8622E]'
-                    : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#C8622E]/50 hover:bg-[#F9F7F3]'
+                    ? 'border-[#2563A6] bg-[#EFF6FF] text-[#2563A6]'
+                    : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#2563A6]/50 hover:bg-[#F9F7F3]'
                 }`}
               >
                 {chip.label}
@@ -250,7 +252,7 @@ export default function MarketplacePage() {
           <div className="flex items-center gap-3 overflow-x-auto">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
               <SlidersHorizontal className="h-4 w-4" />
-              AI Labs
+              {t('marketplace.aiLabs')}
             </div>
             {visibleLabs.map((lab) => (
               <button
@@ -258,8 +260,8 @@ export default function MarketplacePage() {
                 onClick={() => setActiveLab(lab.id === activeLab ? 'all' : lab.id)}
                 className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all interactive ${
                   activeLab === lab.id
-                    ? 'border-[#C8622E] bg-[#C8622E] text-white'
-                    : 'border-[#ECEAE4] bg-[#F9F7F3] text-[#5A5750] hover:border-[#C8622E]/40'
+                    ? 'border-[#2563A6] bg-[#2563A6] text-white'
+                    : 'border-[#ECEAE4] bg-[#F9F7F3] text-[#5A5750] hover:border-[#2563A6]/40'
                 }`}
               >
                 <span className="text-base">{lab.icon}</span>
@@ -276,17 +278,17 @@ export default function MarketplacePage() {
       <main className="mx-auto max-w-[1600px] px-4 py-5 md:px-6">
         <div className="grid gap-5 lg:grid-cols-[250px_minmax(0,1fr)] xl:grid-cols-[270px_minmax(0,1fr)]">
           <aside className="hidden rounded-[28px] border border-[#ECEAE4] bg-white p-4 shadow-sm lg:block lg:sticky lg:top-[132px] lg:h-[calc(100vh-150px)] lg:overflow-y-auto">
-            <div className="rounded-2xl border border-[#EAC7B0] bg-[#FEF6F1] p-4">
-              <p className="text-sm font-semibold text-[#C8622E]">Need help choosing?</p>
+            <div className="rounded-2xl border border-[#B7CCE3] bg-[#F3F8FC] p-4">
+              <p className="text-sm font-semibold text-[#2563A6]">{t('marketplace.needHelp')}</p>
               <p className="mt-1 text-sm leading-6 text-[#5A5750]">
-                Chat with our AI guide for a personalized recommendation in 60 seconds.
+                {t('marketplace.needHelpDesc')}
               </p>
             </div>
 
             <div className="mt-5 space-y-5">
               <section>
                 <div className="mb-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Provider
+                  {t('marketplace.provider')}
                 </div>
                 <div className="space-y-2">
                   {providerOptions.map((provider) => (
@@ -301,7 +303,7 @@ export default function MarketplacePage() {
                               : [...current, provider.id],
                           )
                         }
-                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#C8622E]"
+                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#2563A6]"
                       />
                       <span>{provider.name}</span>
                     </label>
@@ -311,7 +313,7 @@ export default function MarketplacePage() {
 
               <section>
                 <div className="mb-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Pricing model
+                  {t('marketplace.pricingModel')}
                 </div>
                 <div className="space-y-2">
                   {pricingFilters.map((filter) => (
@@ -326,7 +328,7 @@ export default function MarketplacePage() {
                               : [...current, filter.id],
                           )
                         }
-                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#C8622E]"
+                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#2563A6]"
                       />
                       <span>{filter.label}</span>
                     </label>
@@ -336,7 +338,7 @@ export default function MarketplacePage() {
 
               <section>
                 <div className="mb-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Max price /1M tokens
+                  {t('marketplace.maxPrice')}
                 </div>
                 <input
                   type="range"
@@ -344,14 +346,14 @@ export default function MarketplacePage() {
                   max={100}
                   value={priceMax}
                   onChange={(e) => setPriceMax(Number(e.target.value))}
-                  className="w-full accent-[#C8622E]"
+                  className="w-full accent-[#2563A6]"
                 />
-                <div className="mt-2 text-sm text-[#5A5750]">Up to ${priceMax}</div>
+                <div className="mt-2 text-sm text-[#5A5750]">{t('marketplace.upTo', { value: priceMax })}</div>
               </section>
 
               <section>
                 <div className="mb-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Min rating
+                  {t('marketplace.minRating')}
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {[
@@ -364,8 +366,8 @@ export default function MarketplacePage() {
                       onClick={() => setMinRating(pill.value)}
                       className={`rounded-full border px-3 py-1.5 text-sm transition-all interactive ${
                         minRating === pill.value
-                          ? 'border-[#C8622E] bg-[#FDF1EB] text-[#C8622E]'
-                          : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#C8622E]/40'
+                          ? 'border-[#2563A6] bg-[#EFF6FF] text-[#2563A6]'
+                          : 'border-[#ECEAE4] bg-white text-[#5A5750] hover:border-[#2563A6]/40'
                       }`}
                     >
                       {pill.label}
@@ -376,7 +378,7 @@ export default function MarketplacePage() {
 
               <section>
                 <div className="mb-3 text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">
-                  Licence
+                  {t('marketplace.licence')}
                 </div>
                 <div className="space-y-2">
                   {licenseFilters.map((filter) => (
@@ -391,7 +393,7 @@ export default function MarketplacePage() {
                               : [...current, filter.id],
                           )
                         }
-                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#C8622E]"
+                        className="h-4 w-4 rounded border-[#ECEAE4] text-[#2563A6]"
                       />
                       <span>{filter.label}</span>
                     </label>
@@ -405,19 +407,19 @@ export default function MarketplacePage() {
             <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h2 className="font-['Syne'] text-xl font-bold tracking-[-0.03em] text-[#1C1A16]">
-                  {visibleCount.toLocaleString()} models found
+                  {t('marketplace.modelsFound', { count: visibleCount.toLocaleString() })}
                 </h2>
                 <p className="mt-1 text-sm text-[#5A5750]">
-                  Showing JSON-backed models across providers, use cases, and pricing bands.
+                  {t('marketplace.showingJson')}
                 </p>
               </div>
 
               <div className="flex items-center gap-2 text-sm text-[#9E9B93]">
                 <span className="rounded-full border border-[#ECEAE4] bg-white px-3 py-1.5">
-                  Sort: Relevance
+                  {t('marketplace.sortRelevance')}
                 </span>
                 <span className="rounded-full border border-[#ECEAE4] bg-white px-3 py-1.5">
-                  Updated daily
+                  {t('marketplace.updatedDaily')}
                 </span>
               </div>
             </div>
@@ -427,7 +429,7 @@ export default function MarketplacePage() {
                 {activePills.map((pill) => (
                   <span
                     key={pill}
-                    className="rounded-full border border-[#EAC7B0] bg-[#FEF6F1] px-3 py-1 text-xs font-medium text-[#C8622E]"
+                    className="rounded-full border border-[#B7CCE3] bg-[#F3F8FC] px-3 py-1 text-xs font-medium text-[#2563A6]"
                   >
                     {pill}
                   </span>
@@ -437,13 +439,13 @@ export default function MarketplacePage() {
 
             {loading ? (
               <div className="rounded-[28px] border border-[#ECEAE4] bg-white p-12 text-center">
-                <p className="text-xl font-medium text-[#5A5750] mb-2">Loading models...</p>
-                <p className="text-sm text-[#9E9B93]">Fetching the latest catalog from the API.</p>
+                <p className="text-xl font-medium text-[#5A5750] mb-2">{t('marketplace.loadingModels')}</p>
+                <p className="text-sm text-[#9E9B93]">{t('marketplace.fetchingCatalog')}</p>
               </div>
             ) : filteredModels.length === 0 ? (
               <div className="rounded-[28px] border border-dashed border-[#ECEAE4] bg-white p-12 text-center">
-                <p className="text-xl font-medium text-[#5A5750] mb-2">No models found</p>
-                <p className="text-sm text-[#9E9B93]">Try adjusting your filters to see more results.</p>
+                <p className="text-xl font-medium text-[#5A5750] mb-2">{t('marketplace.noModels')}</p>
+                <p className="text-sm text-[#9E9B93]">{t('marketplace.adjustFilters')}</p>
               </div>
             ) : (
               <ModelGrid models={filteredModels} columns={4} />
@@ -454,3 +456,4 @@ export default function MarketplacePage() {
     </motion.div>
   );
 }
+

@@ -21,6 +21,7 @@ import {
   X,
 } from 'lucide-react';
 import * as api from '@/lib/api';
+import { useLanguage } from '@/components/providers/language-provider';
 
 const featurePills = ['Chat Hub', 'Marketplace', 'Discover New', 'Agents'];
 
@@ -56,6 +57,7 @@ const defaultActions: DiscoveryAction[] = [
 
 export default function HomePage() {
   const router = useRouter();
+  const { t } = useLanguage();
   const [searchValue, setSearchValue] = useState('');
   const [actions, setActions] = useState<DiscoveryAction[]>(defaultActions);
   const [labs, setLabs] = useState<HomeLab[]>([]);
@@ -86,6 +88,21 @@ export default function HomePage() {
   } | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const imageInputRef = useRef<HTMLInputElement>(null);
+
+  const openChatHub = (prompt: string, source: string, attachments?: Array<{ type: string; name?: string }>) => {
+    if (typeof window !== 'undefined') {
+      window.sessionStorage.setItem('nexusai:discovery-prompt', prompt);
+      window.sessionStorage.setItem('nexusai:discovery-source', source);
+      window.sessionStorage.setItem('nexusai:discovery-route', '/chat');
+      if (attachments?.length) {
+        window.sessionStorage.setItem('nexusai:discovery-attachments', JSON.stringify(attachments));
+      } else {
+        window.sessionStorage.removeItem('nexusai:discovery-attachments');
+      }
+    }
+
+    router.push('/chat');
+  };
 
   useEffect(() => {
     let mounted = true;
@@ -158,11 +175,11 @@ export default function HomePage() {
   const handleSearch = () => {
     const trimmed = searchValue.trim();
     if (!trimmed) return;
-    launchDiscovery({
-      query: trimmed,
-      source: 'search',
-      attachments: attachedFiles.map((item) => ({ type: item.type, name: item.name })),
-    });
+    openChatHub(
+      trimmed,
+      'landing-search',
+      attachedFiles.map((item) => ({ type: item.type, name: item.name })),
+    );
   };
 
   const handleAction = (action: DiscoveryAction) => {
@@ -190,11 +207,11 @@ export default function HomePage() {
       setSearchValue(transcript);
       if (event.results[event.results.length - 1]?.isFinal) {
         setVoiceOn(false);
-        launchDiscovery({
-          query: transcript,
-          source: 'voice',
-          attachments: attachedFiles.map((item) => ({ type: item.type, name: item.name })),
-        });
+        openChatHub(
+          transcript,
+          'landing-voice',
+          attachedFiles.map((item) => ({ type: item.type, name: item.name })),
+        );
       }
     };
     recognition.onend = () => setVoiceOn(false);
@@ -205,23 +222,20 @@ export default function HomePage() {
   const handleFilePick = (file: File | undefined, type: 'file' | 'image') => {
     if (!file) return;
     setAttachedFiles((current) => [...current, { type, name: file.name }]);
-    setSearchValue(type === 'image'
+    const prompt = type === 'image'
       ? `What can I do with this image: "${file.name}"?`
-      : `Help me analyze this document: "${file.name}"`);
-    launchDiscovery({
-      query: type === 'image'
-        ? `What can I do with this image: "${file.name}"?`
-        : `Help me analyze this document: "${file.name}"`,
-      source: type === 'image' ? 'image-upload' : 'document-upload',
-      attachments: [{ type, name: file.name }],
-    });
+      : `Help me analyze this document: "${file.name}"`;
+    setSearchValue(prompt);
+    openChatHub(prompt, type === 'image' ? 'landing-image-upload' : 'landing-document-upload', [{ type, name: file.name }]);
   };
 
   return (
-    <div className="min-h-[calc(100vh-73px)] bg-[#F6F2EB]">
+    <div className="min-h-[calc(100vh-73px)] bg-transparent">
       <div className="relative min-h-[calc(100vh-73px)] overflow-hidden">
-        <div className="absolute inset-0 opacity-60 [background-image:radial-gradient(rgba(28,26,22,0.10)_1px,transparent_1px)] [background-size:28px_28px]" />
-        <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#FFF8F1] to-transparent" />
+        <div className="absolute inset-0 opacity-40 [background-image:radial-gradient(rgba(24,22,19,0.08)_1px,transparent_1px)] [background-size:26px_26px]" />
+        <div className="absolute inset-x-0 top-0 h-72 bg-[radial-gradient(circle_at_top,rgba(37,99,166,0.16),transparent_58%)]" />
+        <div className="absolute left-[-8rem] top-28 h-56 w-56 rounded-full bg-[rgba(44,106,98,0.1)] blur-3xl" />
+        <div className="absolute right-[-6rem] top-40 h-64 w-64 rounded-full bg-[rgba(37,99,166,0.1)] blur-3xl" />
 
         <main className="relative mx-auto flex min-h-[calc(100vh-73px)] w-full max-w-[1320px] flex-col items-center px-4 py-6 md:px-6">
           <motion.div
@@ -232,7 +246,7 @@ export default function HomePage() {
           >
             {/* <header className="mb-6 flex w-full items-center justify-between rounded-full border border-[#ECEAE4] bg-white/75 px-4 py-3 backdrop-blur-md md:px-5">
               <div className="flex items-center gap-2">
-                <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#C8622E] text-white shadow-sm">
+                <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#2563A6] text-white shadow-sm">
                   <svg viewBox="0 0 24 24" className="h-4.5 w-4.5 fill-current">
                     <path d="M12 3 21 12 12 21 3 12Z" />
                   </svg>
@@ -259,14 +273,14 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={() => router.push('/login')}
-                  className="rounded-full border border-[#ECEAE4] bg-white px-4 py-2 text-sm font-medium text-[#1C1A16] shadow-sm transition hover:border-[#C8622E]/30 hover:text-[#C8622E]"
+                  className="rounded-full border border-[#ECEAE4] bg-white px-4 py-2 text-sm font-medium text-[#1C1A16] shadow-sm transition hover:border-[#2563A6]/30 hover:text-[#2563A6]"
                 >
                   Sign in
                 </button>
                 <button
                   type="button"
                   onClick={() => router.push('/get-started')}
-                  className="rounded-full bg-gradient-to-r from-[#C8622E] to-[#A94F1E] px-5 py-2 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(200,98,46,0.25)] transition hover:-translate-y-0.5"
+                  className="rounded-full bg-gradient-to-r from-[#2563A6] to-[#1F4F85] px-5 py-2 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(37,99,166,0.25)] transition hover:-translate-y-0.5"
                 >
                   Get Started →
                 </button>
@@ -274,30 +288,29 @@ export default function HomePage() {
             </header> */}
 
             <section className="flex w-full flex-1 flex-col items-center justify-center">
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#ECEAE4] bg-white/75 px-3 py-1 text-xs font-medium text-[#5A5750] shadow-sm">
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[color:var(--line)] bg-[rgba(255,253,249,0.9)] px-4 py-1.5 text-xs font-medium text-[color:var(--text2)] shadow-[0_10px_24px_rgba(24,22,19,0.06)]">
                 <span className="h-2 w-2 rounded-full bg-[#2E9E5B]" />
-                525 models live · updated daily
+                {t('landing.badge')}
               </div>
 
               <div className="max-w-[1040px] text-center">
                 <h1 className="mx-auto max-w-[980px] font-['Syne'] text-[clamp(3.3rem,7vw,6.9rem)] font-bold leading-[0.92] tracking-[-0.06em] text-[#1C1A16]">
-                  Find your perfect{' '}
-                  <span className="text-[#C8622E]">
-                    AI model
+                  {t('landing.title.pre')}{' '}
+                  <span className="text-[color:var(--accent)]">
+                    {t('landing.title.highlight')}
                   </span>
                   <br />
-                  with guided discovery
+                  {t('landing.title.post')}
                 </h1>
 
-                <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#5A5750] md:text-lg">
-                  You do not need to know anything about AI to get started. Just click the box below
-                  and we will do the rest together.
+                <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[color:var(--text2)] md:text-lg">
+                  {t('landing.subtitle')}
                 </p>
               </div>
 
-              <div className="mt-12 w-full max-w-[860px] rounded-full border border-[#E6E1D8] bg-white px-3 py-3 shadow-[0_16px_50px_rgba(0,0,0,0.07)]">
+              <div className="mt-12 w-full max-w-[900px] rounded-[2rem] border border-[color:var(--line)] bg-[rgba(255,253,249,0.94)] px-3 py-3 shadow-[0_24px_60px_rgba(24,22,19,0.09)] backdrop-blur-md">
                 <div className="flex flex-col gap-3 md:flex-row md:items-center">
-                  <div className="flex flex-1 items-center gap-3 rounded-full px-3 py-2">
+                  <div className="flex flex-1 items-center gap-3 rounded-[1.5rem] px-3 py-2">
                     <Search className="h-4.5 w-4.5 text-[#9E9B93]" />
                     <input
                       type="text"
@@ -309,14 +322,14 @@ export default function HomePage() {
                           handleSearch();
                         }
                       }}
-                      placeholder="Click here and type anything - or just say hi!"
+                      placeholder={t('landing.inputPlaceholder')}
                       className="w-full border-0 bg-transparent text-[15px] text-[#1C1A16] outline-none placeholder:text-[#9E9B93]"
                     />
-                    <div className="hidden h-6 w-px bg-[#ECEAE4] md:block" />
-                    <button type="button" onClick={handleVoice} className={`hidden text-[#9E9B93] transition hover:text-[#1C1A16] md:inline-flex ${voiceOn ? 'text-[#C8622E]' : ''}`}>
+                    <div className="hidden h-6 w-px bg-[color:var(--line)] md:block" />
+                    <button type="button" onClick={handleVoice} className={`hidden text-[#9E9B93] transition hover:text-[#1C1A16] md:inline-flex ${voiceOn ? 'text-[color:var(--accent)]' : ''}`}>
                       <Mic className="h-4 w-4" />
                     </button>
-                    <button type="button" onClick={() => launchDiscovery({ query: searchValue || 'Help me choose the best model for my project', source: 'search-icon' })} className="hidden text-[#9E9B93] transition hover:text-[#1C1A16] md:inline-flex">
+                    <button type="button" onClick={() => launchDiscovery({ query: searchValue || t('landing.searchIconPrompt'), source: 'search-icon' })} className="hidden text-[#9E9B93] transition hover:text-[#1C1A16] md:inline-flex">
                       <MessageSquareText className="h-4 w-4" />
                     </button>
                     <button type="button" onClick={() => fileInputRef.current?.click()} className="hidden text-[#9E9B93] transition hover:text-[#1C1A16] md:inline-flex">
@@ -332,10 +345,10 @@ export default function HomePage() {
                   <button
                     type="button"
                     onClick={handleSearch}
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C8622E] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(200,98,46,0.25)] transition hover:bg-[#A94F1E]"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[linear-gradient(135deg,var(--accent),#3d86c7)] px-6 py-3 text-sm font-semibold text-white shadow-[0_14px_28px_rgba(37,99,166,0.24)] transition hover:translate-y-[-1px] hover:shadow-[0_18px_34px_rgba(37,99,166,0.28)]"
                   >
                     {resolving ? <Sparkles className="h-4 w-4 animate-pulse" /> : <Search className="h-4 w-4" />}
-                    {resolving ? 'Finding...' : 'Let&apos;s go'}
+                    {resolving ? t('landing.finding') : t('common.chat')}
                   </button>
                 </div>
               </div>
@@ -345,12 +358,12 @@ export default function HomePage() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.25 }}
-                  className="mt-4 w-full max-w-[860px] rounded-[28px] border border-[#EAC7B0] bg-[#FEF6F1] p-4 shadow-[0_10px_30px_rgba(200,98,46,0.08)]"
+                  className="mt-4 w-full max-w-[860px] rounded-[28px] border border-[rgba(37,99,166,0.18)] bg-[linear-gradient(180deg,#f8fbff,#f1f7fb)] p-4 shadow-[0_16px_34px_rgba(37,99,166,0.08)]"
                 >
                   <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                     <div>
-                      <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#C8622E]">
-                        API discovery result
+                      <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[color:var(--accent)]">
+                        {t('landing.discoveryResult')}
                       </div>
                       <div className="mt-1 font-['Syne'] text-xl font-bold tracking-[-0.03em] text-[#1C1A16]">
                         {discoveryResult.title}
@@ -363,21 +376,21 @@ export default function HomePage() {
                       <button
                         type="button"
                         onClick={() => router.push(discoveryResult.route)}
-                        className="inline-flex items-center justify-center rounded-full bg-[#C8622E] px-4 py-2 text-sm font-semibold text-white"
+                        className="inline-flex items-center justify-center rounded-full bg-[color:var(--accent)] px-4 py-2 text-sm font-semibold text-white"
                       >
-                        Continue
+                        {t('common.continue')}
                       </button>
                       <button
                         type="button"
                         onClick={() => setDiscoveryResult(null)}
                         className="inline-flex items-center justify-center rounded-full border border-[#ECEAE4] bg-white px-4 py-2 text-sm font-semibold text-[#5A5750]"
                       >
-                        Dismiss
+                        {t('common.dismiss')}
                       </button>
                     </div>
                   </div>
                   <div className="mt-4 rounded-2xl border border-[#ECEAE4] bg-white p-4">
-                    <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">Suggested prompt</div>
+                    <div className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E9B93]">{t('landing.suggestedPrompt')}</div>
                     <p className="mt-2 text-sm leading-6 text-[#1C1A16]">{discoveryResult.prompt}</p>
                     {discoveryResult.suggestedModels.length > 0 && (
                       <div className="mt-3 flex flex-wrap gap-2">
@@ -418,9 +431,9 @@ export default function HomePage() {
                       key={action.label}
                       type="button"
                       onClick={() => handleAction(action)}
-                      className="group rounded-[22px] border border-[#E5DFD4] bg-white px-3 py-4 text-center shadow-[0_8px_24px_rgba(0,0,0,0.04)] transition hover:-translate-y-1 hover:border-[#C8622E]/35 hover:bg-[#FFF8F1]"
+                      className="group rounded-[24px] border border-[color:var(--line)] bg-[rgba(255,253,249,0.94)] px-3 py-4 text-center shadow-[0_12px_26px_rgba(24,22,19,0.05)] transition hover:-translate-y-1 hover:border-[rgba(37,99,166,0.28)] hover:bg-[#f7fbff]"
                     >
-                      <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-2xl bg-[#F8F4ED] text-[#C8622E] transition group-hover:bg-[#FDF1EB]">
+                      <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-2xl bg-[rgba(37,99,166,0.08)] text-[color:var(--accent)] transition group-hover:bg-[rgba(37,99,166,0.14)]">
                         <Icon className="h-4.5 w-4.5" />
                       </div>
                       <div className="text-[0.86rem] font-semibold leading-5 text-[#1C1A16]">
@@ -443,7 +456,7 @@ export default function HomePage() {
                       <button
                         type="button"
                         onClick={() => setAttachedFiles((current) => current.filter((_, i) => i !== index))}
-                        className="text-[#9E9B93] transition hover:text-[#C8622E]"
+                        className="text-[#9E9B93] transition hover:text-[#2563A6]"
                       >
                         <X className="h-3.5 w-3.5" />
                       </button>
@@ -462,7 +475,7 @@ export default function HomePage() {
                   <button
                     type="button"
                     onClick={() => router.push('/marketplace')}
-                    className="text-sm font-medium text-[#C8622E] transition hover:text-[#A94F1E]"
+                    className="text-sm font-medium text-[#2563A6] transition hover:text-[#1F4F85]"
                   >
                     See all labs →
                   </button>
@@ -474,7 +487,7 @@ export default function HomePage() {
                       key={lab.id}
                       type="button"
                       onClick={() => router.push('/marketplace')}
-                      className="group rounded-[18px] border border-[#E5DFD4] bg-[#F8F4ED] px-3 py-5 text-center shadow-[0_8px_20px_rgba(0,0,0,0.03)] transition hover:-translate-y-1 hover:border-[#C8622E]/35 hover:bg-[#FFF8F1]"
+                      className="group rounded-[20px] border border-[color:var(--line)] bg-[rgba(250,246,240,0.88)] px-3 py-5 text-center shadow-[0_10px_22px_rgba(24,22,19,0.04)] transition hover:-translate-y-1 hover:border-[rgba(184,104,61,0.35)] hover:bg-[#fff8f1]"
                     >
                       <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm transition group-hover:scale-105">
                         {lab.icon}
@@ -498,7 +511,7 @@ export default function HomePage() {
                   <button
                     type="button"
                     onClick={() => router.push('/marketplace')}
-                    className="text-sm font-medium text-[#C8622E] transition hover:text-[#A94F1E]"
+                    className="text-sm font-medium text-[#2563A6] transition hover:text-[#1F4F85]"
                   >
                     Browse all 525 →
                   </button>
@@ -510,7 +523,7 @@ export default function HomePage() {
                       key={model.id}
                       type="button"
                       onClick={() => launchDiscovery({ query: `Tell me about ${model.name}`, action: model.name, source: 'featured-model' })}
-                      className="group rounded-[28px] border border-[#E5DFD4] bg-white p-5 text-left shadow-[0_10px_28px_rgba(0,0,0,0.05)] transition hover:-translate-y-1 hover:border-[#C8622E]/35 hover:shadow-[0_14px_36px_rgba(0,0,0,0.08)]"
+                      className="group rounded-[30px] border border-[color:var(--line)] bg-[rgba(255,253,249,0.96)] p-5 text-left shadow-[0_14px_30px_rgba(24,22,19,0.06)] transition hover:-translate-y-1 hover:border-[rgba(184,104,61,0.35)] hover:shadow-[0_18px_40px_rgba(24,22,19,0.08)]"
                     >
                       <div className="flex items-start justify-between gap-3">
                         <div className="flex items-start gap-3">
@@ -523,7 +536,7 @@ export default function HomePage() {
                           </div>
                         </div>
                         {model.badge ? (
-                          <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${model.badgeClass || 'bg-[#FDF1EB] text-[#C8622E]'}`}>
+                          <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${model.badgeClass || 'bg-[#EFF6FF] text-[#2563A6]'}`}>
                             {model.badge}
                           </span>
                         ) : null}
@@ -552,7 +565,7 @@ export default function HomePage() {
                           </div>
                           <div className="font-medium text-[#0A7C6A]">{model.price}</div>
                         </div>
-                        <div className="mt-4 flex items-center justify-end text-sm font-medium text-[#C8622E]">
+                        <div className="mt-4 flex items-center justify-end text-sm font-medium text-[#2563A6]">
                           Try →
                         </div>
                       </div>
@@ -571,3 +584,4 @@ export default function HomePage() {
     </div>
   );
 }
+

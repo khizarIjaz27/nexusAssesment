@@ -58,6 +58,14 @@ type DiscoveryResolveResponse = {
   };
 };
 
+type ChatToolMode = 'voice-to-voice' | 'voice-to-text' | 'document-upload' | 'image-upload';
+
+type ChatToolResponse = ApiResponse<{
+  tool: ChatToolMode;
+  reply: string;
+  prompt?: string;
+}>;
+
 // Helper function to simulate API delay
 const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -694,6 +702,62 @@ export const getConversation = async (id: string): Promise<ApiResponse<ChatConve
     success: true,
     data: conversation
   };
+};
+
+export const runChatTool = async (data: {
+  mode: ChatToolMode;
+  transcript?: string;
+  fileName?: string;
+  mimeType?: string;
+}): Promise<ChatToolResponse> => {
+  try {
+    return await apiRequest<ChatToolResponse>('/chat/tools', {
+      method: 'POST',
+      body: JSON.stringify(data),
+    });
+  } catch {
+    await delay(450);
+
+    if (data.mode === 'voice-to-voice') {
+      return {
+        success: true,
+        data: {
+          tool: data.mode,
+          reply: `I heard: "${data.transcript || 'your voice note'}". I can help you turn that into a plan, compare models, or continue the conversation by voice.`,
+          prompt: data.transcript,
+        },
+      };
+    }
+
+    if (data.mode === 'voice-to-text') {
+      return {
+        success: true,
+        data: {
+          tool: data.mode,
+          reply: `Transcript captured successfully. I converted your audio into text${data.transcript ? `: "${data.transcript}"` : ''}.`,
+          prompt: data.transcript,
+        },
+      };
+    }
+
+    if (data.mode === 'document-upload') {
+      return {
+        success: true,
+        data: {
+          tool: data.mode,
+          reply: `Document "${data.fileName || 'your file'}" uploaded. I can summarize it, extract key points, or recommend the best model for analyzing it.`,
+        },
+      };
+    }
+
+    return {
+      success: true,
+      data: {
+        tool: data.mode,
+        reply: `Image "${data.fileName || 'your image'}" added to chat. I can help describe it, generate prompts from it, or suggest multimodal models for it.`,
+      },
+    };
+  }
 };
 
 // Agent functions

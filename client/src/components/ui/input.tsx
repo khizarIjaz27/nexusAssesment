@@ -40,7 +40,7 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
               placeholder:text-[#9E9B93]
               focus:outline-none
               focus:ring-2
-              ${error ? 'focus:ring-[#9B2042]' : 'focus:ring-[#C8622E]'}
+              ${error ? 'focus:ring-[#9B2042]' : 'focus:ring-[#2563A6]'}
               focus:ring-offset-2
               transition-all duration-200
               ${className}
@@ -61,3 +61,4 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
 Input.displayName = 'Input';
 
 export { Input };
+

@@ -19,15 +19,19 @@ const heightClasses = {
   lg: 'h-16',
 };
 
+const createInitialBarHeights = () =>
+  Array.from({ length: NUM_BARS }, (_, index) => {
+    const wave = Math.sin((index / NUM_BARS) * Math.PI * 3);
+    return 28 + ((wave + 1) / 2) * 52;
+  });
+
 export function Sparkline({
   data,
   height = 'md',
   showValue = false,
   className = '',
 }: SparklineProps) {
-  const [barHeights, setBarHeights] = useState<number[]>(
-    Array.from({ length: NUM_BARS }, () => Math.random() * 100)
-  );
+  const [barHeights, setBarHeights] = useState<number[]>(() => data?.slice(0, NUM_BARS) ?? createInitialBarHeights());
   const [highlightedBar, setHighlightedBar] = useState(-1);
 
   // Auto-ticker effect: shift bars and add new random height
@@ -48,7 +52,7 @@ export function Sparkline({
   }, []);
 
   const maxVal = Math.max(...barHeights);
-  const activeColor = 'bg-[#C8622E]';
+  const activeColor = 'bg-[#2563A6]';
   const inactiveColor = 'bg-[#ECEAE4]';
 
   return (
@@ -101,3 +105,4 @@ export function Sparkline({
     </div>
   );
 }
+

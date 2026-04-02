@@ -21,10 +21,10 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     },
     ref
   ) => {
-    const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C8622E] focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed interactive';
+    const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563A6] focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed interactive';
 
     const variants = {
-      primary: 'bg-gradient-to-r from-[#C8622E] to-[#E07C3C] text-white hover:shadow-lg hover:from-[#D46A33] hover:to-[#E88443]',
+      primary: 'bg-gradient-to-r from-[#2563A6] to-[#3D86C7] text-white hover:shadow-lg hover:from-[#2F76BA] hover:to-[#4A96DA]',
       ghost: 'text-[#5A5750] hover:text-[#1C1A16] hover:bg-[#ECEAE4]',
       outline: 'border border-[#ECEAE4] text-[#5A5750] hover:border-[#9E9B93] hover:text-[#1C1A16] hover:bg-[#F4F2EE]'
     };
@@ -74,3 +74,4 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
 Button.displayName = 'Button';
 
 export { Button };
+

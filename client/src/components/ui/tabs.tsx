@@ -40,8 +40,8 @@ export function Tabs({
               disabled={tab.disabled}
               className={`
                 relative px-4 py-3 font-medium text-sm transition-colors
-                ${isActive ? 'text-[#C8622E]' : 'text-[#5A5750]'}
-                ${!isActive ? 'hover:text-[#1C1A16]' : 'hover:text-[#C8622E]'}
+                ${isActive ? 'text-[#2563A6]' : 'text-[#5A5750]'}
+                ${!isActive ? 'hover:text-[#1C1A16]' : 'hover:text-[#2563A6]'}
                 disabled:opacity-50 disabled:cursor-not-allowed
                 interactive
               `}
@@ -59,7 +59,7 @@ export function Tabs({
                   initial={{ width: 0 }}
                   animate={{ width: '100%' }}
                   transition={{ type: 'spring', stiffness: 500, damping: 30 }}
-                  className="absolute bottom-0 left-0 h-0.5 bg-[#C8622E] rounded-t"
+                  className="absolute bottom-0 left-0 h-0.5 bg-[#2563A6] rounded-t"
                 />
               )}
             </button>

@@ -7,7 +7,7 @@ export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
 
 const variantStyles = {
   new: 'bg-[rgba(30,77,168,0.1)] text-[#1E4DA8] border border-[rgba(30,77,168,0.2)]',
-  hot: 'bg-[rgba(200,98,46,0.1)] text-[#C8622E] border border-[rgba(200,98,46,0.2)]',
+  hot: 'bg-[rgba(37,99,166,0.1)] text-[#2563A6] border border-[rgba(37,99,166,0.2)]',
   open: 'bg-[rgba(10,94,73,0.1)] text-[#0A5E49] border border-[rgba(10,94,73,0.2)]',
   beta: 'bg-[rgba(138,90,0,0.1)] text-[#8A5A00] border border-[rgba(138,90,0,0.2)]',
 };

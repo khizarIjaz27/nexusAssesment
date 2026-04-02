@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "../src/app/globals.css";
 import { SiteShell } from "@/components/layout/site-shell";
+import { LanguageProvider } from "@/components/providers/language-provider";
 
 export const metadata: Metadata = {
   title: "NexusAI",
@@ -13,9 +14,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body>
-        <SiteShell>{children}</SiteShell>
+    <html lang="en" suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        <LanguageProvider>
+          <SiteShell>{children}</SiteShell>
+        </LanguageProvider>
       </body>
     </html>
   );
